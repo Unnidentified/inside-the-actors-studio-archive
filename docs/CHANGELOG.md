@@ -5,6 +5,21 @@ Archive additions and tooling changes, newest first. The format follows
 rather than versioned: each one matches a release tag named after the day the
 Drive folder changed.
 
+## [2026-12-18]
+
+### Removed
+
+* Duplicate `SD2` copies for S08E09 (Sarah Jessica Parker), S12E07 (Dave
+  Chappelle), and S20E02 (Cast of How I Met Your Mother), freeing roughly
+  2.0 GB across the archive.
+
+### Changed
+
+* Renamed the surviving S08E09 and S12E07 copies without the cut suffix, and
+  relabeled S20E02 from `SD` to `HD` to match its 1280x720 resolution.
+* Updated `LEGACY_EXCEPTIONS` in `itas/naming.py` and the legacy counts in
+  [known-issues.md](known-issues.md) for S08E09.
+
 ## [2026-10-12]
 
 ### Changed

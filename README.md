@@ -38,8 +38,8 @@ Discussions: [r/ForgottenTV](https://www.reddit.com/r/ForgottenTV/comments/1wem0
 | Preserved | 225 (81.2%) |
 | Missing | 52 |
 | Specials and extras | 13 |
-| Video files | 287 across 238 distinct episodes |
-| Total size | 165.4 GB |
+| Video files | 284 across 238 distinct episodes |
+| Total size | 163.4 GB |
 
 Episode numbering, air dates and season placement follow the
 [Wikipedia episode list](https://en.wikipedia.org/wiki/List_of_Inside_the_Actors_Studio_episodes).
@@ -101,6 +101,7 @@ CI unchanged. Command reference, filename convention and data model are in
 
 Full history in [docs/CHANGELOG.md](docs/CHANGELOG.md).
 
+* 12/18/2026: removed duplicate S08E09, S12E07, and S20E02 files; relabeled S20E02 as HD
 * 09/28/2026: Philip Seymour Hoffman (recovered lost episode), Edward Norton broadcast master
 * 09/12/2026: mirror threads restored across Reddit
 * 09/06/2026: Anthony Quinn, Queen Latifah

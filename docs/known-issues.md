@@ -31,11 +31,11 @@ it, so a second mismatch cannot slip in unnoticed.
 
 Status: accepted, documented in `itas/naming.py` under `LEGACY_EXCEPTIONS`.
 
-33 video files do not follow `S{SS}E{EE}.{Guest}-{YYYY.MM.DD}.ITAS.{SD|HD}.mp4`:
+32 video files do not follow `S{SS}E{EE}.{Guest}-{YYYY.MM.DD}.ITAS.{SD|HD}.mp4`:
 
 | Kind | Count | Example |
 | --- | --- | --- |
-| AVI/MKV originals | 15 | `S08E01.BenStiller-2001.09.30.ITAS.SD.avi` |
+| AVI/MKV originals | 14 | `S08E01.BenStiller-2001.09.30.ITAS.SD.avi` |
 | Season 0 extras | 11 | `S00E04.RobertDeNiro.DeletedScenes#1.ITAS.SD.mp4` |
 | Doubled extension | 2 | `S11E02.JamesGandolfini-2004.10.17.ITAS.SD.mp4.mp4` |
 | Markers in the wrong place | 5 | `S12E03.QueenLatifah(RussianDub)-2006.01.08.ITAS.SD.mp4` |
