@@ -46,10 +46,15 @@ was verified.
 
 ## Contributing flow
 
-Contributors attach episode files directly to a GitHub issue. A maintainer
-saves the file, deletes the attachment from GitHub, and closes the issue once
-it is verified and in the archive. Do not point people at a Drive staging
-folder. Nothing should stay hosted on GitHub.
+Contributors attach episode files directly to a GitHub issue, or share a
+download link when GitHub rejects the upload by file type or size. A
+maintainer saves the file, deletes any attachment from GitHub, and closes the
+issue once it is verified and in the archive. Do not point people at a Drive
+staging folder. Nothing should stay hosted on GitHub.
+
+Removing a file you do not own from a shared Drive folder unlinks it instead of
+trashing it. Deletions meant to reclaim storage must run from the folder
+owner's account.
 
 ## Checks before pushing
 
@@ -57,7 +62,7 @@ folder. Nothing should stay hosted on GitHub.
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 
-pytest                  # 118 tests
+pytest                  # 120 tests
 ruff check .            # lint
 itas audit --strict     # cross-check Wikipedia / Drive / checklist
 itas verify-names --strict
@@ -68,19 +73,18 @@ downgraded to INFO in `itas/audit.py::KNOWN_ISSUES` so CI stays green.
 
 ## Data files are generated
 
-`data/episodes.json`, `data/drive_snapshot.*` and the availability checklist in
-`README.md` and `available-global.txt` are all generated. Do not hand-edit
-them:
+`data/episodes.json`, `data/drive_snapshot.json` and the availability
+checklist in `available-global.txt` are all generated. Do not hand-edit them:
 
 ```bash
 itas parse-wiki                              # rebuild data/episodes.json
 itas index --folder <drive-url>              # rebuild the snapshot (needs GDRIVE_API_KEY)
-itas render --write --also README.md         # regenerate both checklists
+itas render --write                          # regenerate available-global.txt
 ```
 
 ## Known issues
 
 `known-issues.md` in this folder lists problems that are understood but not
 fixed, including `S15E02` (a James Lipton special filed under the Dave
-Chappelle slot) and the 33 files that predate the filename convention. Read it
+Chappelle slot) and the 32 files that predate the filename convention. Read it
 before "fixing" either.

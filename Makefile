@@ -6,7 +6,7 @@ help:
 	@echo "make lint     run ruff"
 	@echo "make audit    cross-check Wikipedia, Drive and the tracking post"
 	@echo "make names    verify archive filenames against the convention"
-	@echo "make render   regenerate the checklist in available-global.txt and README.md"
+	@echo "make render   regenerate the checklist in available-global.txt"
 	@echo "make index    refresh the Drive snapshot (needs GDRIVE_API_KEY)"
 
 install:
@@ -25,7 +25,7 @@ names:
 	python -m itas.cli verify-names
 
 render:
-	python -m itas.cli render --write --also README.md
+	python -m itas.cli render --write
 
 index:
 	python -m itas.cli index --folder "$(FOLDER)"

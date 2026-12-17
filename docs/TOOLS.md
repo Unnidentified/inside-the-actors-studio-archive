@@ -65,8 +65,8 @@ Prints the availability checklist, or writes it back into a document.
 
 ```bash
 itas render
-itas render --write                              # rewrite the section in the master post
-itas render --write --also README.md             # and in the README
+itas render --write                              # rewrite available-global.txt
+itas render --write --also OTHER.md              # also update a secondary file
 ```
 
 The checklist comes from `data/drive_snapshot.json` and `data/episodes.json`.
@@ -84,8 +84,9 @@ itas index --folder <id> --dry-run
 ```
 
 Writes `drive_snapshot.json`, `drive_snapshot.csv` and
-`drive_snapshot_files.txt` into `data/`, or into `--out`. The API key needs
-the Drive API v3 enabled and the folder has to be public.
+`drive_snapshot_files.txt` into `data/`, or into `--out`; only
+`data/drive_snapshot.json` is tracked in git. The API key needs the Drive API
+v3 enabled and the folder has to be public.
 
 ### `itas parse-wiki`
 
@@ -147,7 +148,11 @@ Season {SS}/S{SS}E{EE}.{GuestNamePascalCase}-{YYYY.MM.DD}.ITAS.{SD|HD}[cut].mp4
 | Quality | `SD` under 720p, `HD` at or above | `SD` |
 | Cut | numeric suffix for alternate versions | `SD2` |
 
-Accepted containers are `mp4`, `mkv` and `avi`. New additions should be `mp4`.
+Canonical filenames require `.mp4`; `itas verify-names --strict` fails on
+`.avi` or `.mkv` files unless they are listed in
+`itas/naming.py::LEGACY_EXCEPTIONS` with a reason. Transcode new non-MP4
+captures with `ffmpeg` below, or add an explicit legacy exemption if keeping
+an original file as-is.
 
 Files that predate the convention are listed by name in
 `itas/naming.py::LEGACY_EXCEPTIONS` with a reason. `itas verify-names` reports
@@ -173,7 +178,9 @@ gives a 4:3 frame at 576p, the archive's standard SD size. `crf 19` with
 `+faststart` moves the moov atom to the front so the file streams in a browser
 instead of downloading in full first.
 
-Keep the original if it is the only copy of that cut.
+Keep the original file archived separately, or exempt it in
+`LEGACY_EXCEPTIONS` if it is the only copy of that cut and cannot be
+transcoded to `.mp4`.
 
 ## Development
 

@@ -21,12 +21,16 @@ once the file is verified and in the archive. Nothing stays hosted on GitHub.
 
 1. Save the file from the issue attachment or shared link.
 2. Name it following the convention below.
-3. Run `itas index` to refresh the snapshot, then `itas audit` to confirm the
-   file is picked up and matches Wikipedia.
-4. Run `itas render --write --also README.md` to regenerate the checklist in
-   `available-global.txt` and `README.md`.
+3. Run `itas index` to refresh `data/drive_snapshot.json`, then `itas audit`
+   to confirm the file is picked up and matches Wikipedia.
+4. Run `itas render --write` to regenerate the checklist in
+   `available-global.txt`.
 5. Add an entry to `docs/CHANGELOG.md` under today's date.
 6. Delete any attachment from the issue and close it.
+
+Note on Drive permissions: removing a file you do not own from a shared
+folder unlinks it instead of trashing it. Any deletion meant to reclaim storage
+must be run from the folder owner's account.
 
 ## Filename convention
 
@@ -34,15 +38,10 @@ once the file is verified and in the archive. Nothing stays hosted on GitHub.
 S{SS}E{EE}.{GuestNamePascalCase}-{YYYY.MM.DD}.ITAS.{SD|HD}[cut].mp4
 ```
 
-* season and episode zero-padded to two digits
-* guest name in PascalCase, no spaces, no punctuation
-* air date from Wikipedia as `YYYY.MM.DD`
-* `SD` below 720p, `HD` at or above
-* alternate cuts get a numeric suffix: `SD1`, `SD2`, `HD1`
-
-`itas verify-names` checks all of this. Files that predate the convention are
-listed by name in `itas/naming.py` with a reason. Do not add new exceptions
-without one.
+`itas verify-names` enforces this pattern. See
+[docs/TOOLS.md](docs/TOOLS.md#filename-convention) for the full field table,
+legacy exception rules, and the `ffmpeg` normalization command for new
+captures.
 
 ## Working on the tooling
 
@@ -82,8 +81,8 @@ test suite fast enough to run on every push.
 Both data files are committed so the repository is auditable offline:
 
 ```bash
-itas parse-wiki                      # data/episodes.json from the wikitext
-itas index --folder <drive-url>      # data/drive_snapshot.{json,csv,txt}
+itas parse-wiki                      # rebuild data/episodes.json from wikitext
+itas index --folder <drive-url>      # refresh data/drive_snapshot.json (also exports .csv/.txt)
 ```
 
 `itas index` needs `GDRIVE_API_KEY` set to a key with the Drive API enabled.
