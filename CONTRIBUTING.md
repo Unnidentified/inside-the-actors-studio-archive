@@ -25,7 +25,7 @@ once the file is verified and in the archive. Nothing stays hosted on GitHub.
    to confirm the file is picked up and matches Wikipedia.
 4. Run `itas render --write` to regenerate the checklist in
    `available-global.txt`.
-5. Add an entry to `docs/CHANGELOG.md` under today's date.
+5. Add an entry to `docs/changelog.md` under today's date.
 6. Delete any attachment from the issue and close it.
 
 Note on Drive permissions: removing a file you do not own from a shared
@@ -39,7 +39,7 @@ S{SS}E{EE}.{GuestNamePascalCase}-{YYYY.MM.DD}.ITAS.{SD|HD}[cut].mp4
 ```
 
 `itas verify-names` enforces this pattern. See
-[docs/TOOLS.md](docs/TOOLS.md#filename-convention) for the full field table,
+[docs/tools.md](docs/tools.md#filename-convention) for the full field table,
 legacy exception rules, and the `ffmpeg` normalization command for new
 captures.
 
