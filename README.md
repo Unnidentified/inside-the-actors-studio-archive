@@ -17,7 +17,8 @@ Discussions: [r/ForgottenTV](https://www.reddit.com/r/ForgottenTV/comments/1wem0
 [r/DHExchange](https://www.reddit.com/r/DHExchange/comments/1wem2qq/inside_the_actors_studio_1994_an_almost_complete/),
 [r/acting](https://www.reddit.com/r/acting/comments/1wenhsn/inside_the_actors_studio_1994_an_almost_complete/)
 
-<img src="assets/landscape.jpg" alt="Inside the Actors Studio title card" width="100%" />
+<img width="3000" height="1686" alt="landscape" src="https://github.com/user-attachments/assets/d58c3b9f-01be-4965-ae13-012df4dbf5de" />
+
 
 ### Table of Contents
 
