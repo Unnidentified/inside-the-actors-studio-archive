@@ -24,7 +24,7 @@ file is verified and in the archive. Nothing stays hosted on GitHub.
    file is picked up and matches Wikipedia.
 4. Run `itas render --write` to regenerate the checklist in
    `available-global.txt`.
-5. Add an entry to `CHANGELOG.md` under today's date.
+5. Add an entry to `docs/CHANGELOG.md` under today's date.
 6. Delete the attachment from the issue and close it.
 
 ## Filename convention
@@ -89,15 +89,34 @@ itas index --folder <drive-url>      # data/drive_snapshot.{json,csv,txt}
 Both commands rewrite files in place. Commit the result together with the
 changelog entry that explains it.
 
-## Commit messages
+## Commits and pull requests
 
-Imperative mood, and say why rather than only what:
+Every change lands through a branch and a pull request, squash merged. The
+pull request title becomes the commit subject on `main`, so keep it short and
+give it a prefix:
 
+```text
+archive: add S06E10 Philip Seymour Hoffman
+docs: refresh repository presentation
+fix: stop the audit flagging alternate cuts as duplicates
+ci: pin the Python matrix to 3.12
+chore: refresh the Drive snapshot
 ```
-Add S06E10 Philip Seymour Hoffman from the Biography Channel master
 
-The UK broadcast runs 41m21s against the 38m syndicated cut, so this is
-the longest version known. Only Mary Tyler Moore remains missing in S6.
+Prefixes in use: `archive:` for episodes added to or removed from the
+archive, `docs:`, `fix:`, `feat:`, `ci:`, `chore:` and `test:` for everything
+else.
+
+The pull request description carries the detail the subject leaves out: what
+changed, why, and how it was verified. For an archive addition, say where the
+copy came from and how it compares with what was there before, for example the
+runtime against the syndicated cut.
+
+Before opening the pull request, run the checks:
+
+```bash
+pytest
+ruff check .
+itas audit --strict
+itas verify-names --strict
 ```
-
-`Update README.md`-style messages make the history unreadable a year later.

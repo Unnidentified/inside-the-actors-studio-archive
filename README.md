@@ -1,5 +1,8 @@
 # Inside the Actors Studio (1994-2018): archival index
 
+[![CI](https://github.com/Unnidentified/inside-the-actors-studio-archive/actions/workflows/ci.yml/badge.svg)](https://github.com/Unnidentified/inside-the-actors-studio-archive/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A preservation index for *Inside the Actors Studio*: the 277 episodes of the
 Bravo and Ovation run, plus the specials and DVD extras that circulate with
 them.
@@ -13,6 +16,20 @@ Archive: [Google Drive public folder](https://drive.google.com/drive/folders/1_3
 Discussions: [r/ForgottenTV](https://www.reddit.com/r/ForgottenTV/comments/1wem0ga/inside_the_actors_studio_1994_an_almost_complete/),
 [r/DHExchange](https://www.reddit.com/r/DHExchange/comments/1wem2qq/inside_the_actors_studio_1994_an_almost_complete/),
 [r/acting](https://www.reddit.com/r/acting/comments/1wenhsn/inside_the_actors_studio_1994_an_almost_complete/)
+
+<img src="assets/landscape.jpg" alt="Inside the Actors Studio title card" width="100%" />
+
+### Table of Contents
+
+- [Status](#status)
+- [Repository layout](#repository-layout)
+- [Using the tooling](#using-the-tooling)
+- [Recent additions](#recent-additions)
+- [Availability checklist](#availability-checklist)
+- [Contributing](#contributing)
+- [Licence](#licence)
+
+---
 
 ## Status
 
@@ -34,11 +51,16 @@ Wikipedia, Wikipedia wins.
 snapshot of the Drive folder and the checklist below, and fails if the three
 disagree.
 
+---
+
 ## Repository layout
 
 ```text
 .
 ├── README.md              # this file
+├── CONTRIBUTING.md        # reporting an episode, working on the code
+├── SECURITY.md            # reporting a problem with the tooling
+├── assets/                # artwork used in this README
 ├── itas/                  # the audit tooling
 ├── data/
 │   ├── episodes.json         # canonical episode list, parsed from the wikitext
@@ -49,15 +71,17 @@ disagree.
 ├── tests/                 # pytest suite, including checks against real data
 ├── docs/
 │   ├── TOOLS.md              # CLI reference and conventions
-│   ├── CONTRIBUTING.md       # reporting an episode, working on the code
 │   ├── CHANGELOG.md          # archive additions, newest first
 │   ├── AGENTS.md             # working notes for coding agents
 │   └── known-issues.md       # understood problems that are not yet fixed
+├── .github/               # workflows, issue templates, PR template
 └── available-global.txt   # the master post, with the generated checklist
 ```
 
 Both data files are committed, so the repository can be audited without
 network access or credentials.
+
+---
 
 ## Using the tooling
 
@@ -75,6 +99,8 @@ itas parse-wiki                   # rebuild data/episodes.json from the wikitext
 CI unchanged. Command reference, filename convention and data model are in
 [docs/TOOLS.md](docs/TOOLS.md).
 
+---
+
 ## Recent additions
 
 Full history in [docs/CHANGELOG.md](docs/CHANGELOG.md).
@@ -88,6 +114,8 @@ Full history in [docs/CHANGELOG.md](docs/CHANGELOG.md).
 * 01/07/2026: Lee Grant, Tommy Lee Jones, Edward Norton, Brad Pitt
 * 12/23/2025: Julia Roberts (lost media), Kristen Wiig
 * 12/17/2025: initial release, 195 series episodes and 13 specials
+
+---
 
 ## Availability checklist
 
@@ -455,9 +483,11 @@ Full history in [docs/CHANGELOG.md](docs/CHANGELOG.md).
 
 ## Contributing
 
-Missing an episode, or have a better copy? See [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md).
+Missing an episode, or have a better copy? See [CONTRIBUTING.md](CONTRIBUTING.md).
 Problems that are documented rather than fixed are in
 [docs/known-issues.md](docs/known-issues.md).
+
+---
 
 ## Licence
 
