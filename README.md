@@ -4,10 +4,9 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A preservation index for *Inside the Actors Studio*: the 277 episodes of the
-Bravo and Ovation run, plus the specials and DVD extras that circulate with
-them.
+Bravo and Ovation run, plus some specials and DVD extras.
 
-The video lives in a public Google Drive folder. This repository holds the
+The videos live in a public Google Drive folder. This repository simply holds the
 index of what is in it, the tooling that checks the index, and the checklist
 the archive is published against.
 
