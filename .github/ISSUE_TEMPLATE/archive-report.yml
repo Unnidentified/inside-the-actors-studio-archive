@@ -1,13 +1,13 @@
 name: Archive report
 description: A duplicate, a better copy, or a file that is not what its name says
 title: "[REPORT] S__E__ - Guest"
-labels: report
+labels: [report]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting. If you have a better copy of the episode,
-        attach it to this issue instead and use the episode submission form.
+        Thanks for reporting. If you have a better copy of the episode, use the
+        episode submission form instead of this one.
   - type: dropdown
     id: kind
     attributes:

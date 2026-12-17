@@ -1,14 +1,17 @@
 ---
 name: Episode submission
+description: Submit a missing episode or a better copy of an existing one
 title: "[EPISODE] S__E__ - Guest"
-labels: submission
+labels: [submission]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for contributing. Attach the video file to this issue; a
-        maintainer saves it, deletes the attachment from GitHub, and closes
-        the issue once it is verified and in the archive.
+        Thanks for contributing. Attach the video file to this issue if
+        GitHub accepts the size and format; if it rejects the upload, paste a
+        download link in the notes field instead. A maintainer saves the file,
+        deletes any attachment from GitHub, and closes the issue once it is
+        verified and in the archive.
   - type: input
     id: episode
     attributes:
