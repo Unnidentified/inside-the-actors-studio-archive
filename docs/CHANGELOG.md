@@ -2,8 +2,8 @@
 
 Archive additions and tooling changes, newest first. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Entries are dated
-rather than versioned: each one matches a release tag named after the day the
-Drive folder changed.
+rather than versioned: archive update entries match a release tag named after
+the day the Drive folder changed.
 
 ## [2026-12-18]
 
@@ -19,6 +19,10 @@ Drive folder changed.
   relabeled S20E02 from `SD` to `HD` to match its 1280x720 resolution.
 * Updated `LEGACY_EXCEPTIONS` in `itas/naming.py` and the legacy counts in
   [known-issues.md](known-issues.md) for S08E09.
+* Made [available-global.txt](../available-global.txt) the single canonical
+  checklist by linking to it from `README.md` instead of duplicating the list,
+  and documented the identical `S04E07`/`S13E12` Anthony Hopkins files in
+  [known-issues.md](known-issues.md).
 
 ## [2026-10-12]
 

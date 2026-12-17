@@ -8,6 +8,11 @@
 
 ***NOTE: Episode numbering, dates, seasons, and positioning are prioritized based on this*** [*Wikipedia List of Inside the Actors Studio episodes*](https://en.wikipedia.org/wiki/List_of_Inside_the_Actors_Studio_episodes)*.* ***This repo, the posts and the Google Drive archive are updated regularly (well... from time to time), revised for inconsistencies in naming, and when I find or I'm reached out by people with new episodes, I try to add them as quickly as possible.***
 
+>**12/18/2026.**  
+• Removed duplicate `SD2` copies for S08E09, S12E07, and S20E02, renamed the surviving S08E09 and S12E07 files, and relabeled S20E02 as `HD`.
+
+‎ ‎ ‎ ‎ ‎-------------------
+
 >**09/28/2026.**  
 • \[S06E10\] Added Philip Seymour Hoffman (episode 10 from season 06). Recovered lost episode from UK/Europe Biography Channel broadcast DVD master (41m 21s, H.264/AAC MP4). Only 1 missing episode remains in S06 (Mary Tyler Moore).  
 • \[S09E08\] Added higher quality DVD broadcast master of Edward Norton (episode 08 from season 09).  
@@ -89,7 +94,7 @@ Restored posts across reddit. First a YouTube channel got taken down, now my thr
 
 ‎ ‎
 
-# Updated Episode List (as of 08.27.2026 -11:52)
+# Updated Episode List
 
 **Specials / Season 0**
 

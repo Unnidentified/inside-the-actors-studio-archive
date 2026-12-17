@@ -1,8 +1,7 @@
 """Render the availability checklist from an audit result.
 
-The checklist in ``available-global.txt`` and ``README.md`` is generated, not
-hand-maintained. Keeping it derived from the archive snapshot means the two
-can never drift apart again.
+The checklist in ``available-global.txt`` is generated, not hand-maintained.
+Keeping it derived from the archive snapshot stops the list from drifting.
 """
 
 from __future__ import annotations
