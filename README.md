@@ -66,9 +66,9 @@ snapshot of the Drive folder and the checklist in
 │   └── drive_snapshot.json   # every file and folder in the Drive archive
 ├── tests/                 # pytest suite, including checks against real data
 ├── docs/
-│   ├── TOOLS.md              # CLI reference and conventions
-│   ├── CHANGELOG.md          # archive additions, newest first
-│   ├── AGENTS.md             # working notes for coding agents
+│   ├── tools.md              # CLI reference and conventions
+│   ├── changelog.md          # archive additions, newest first
+│   ├── agents.md             # working notes for coding agents
 │   └── known-issues.md       # understood problems that are not yet fixed
 ├── .github/               # workflows, issue templates, PR template
 └── available-global.txt   # the master post, with the generated checklist
@@ -93,13 +93,13 @@ itas parse-wiki                   # rebuild data/episodes.json from the wikitext
 
 `itas audit` exits non-zero when something is inconsistent, so it can run in
 CI unchanged. Command reference, filename convention and data model are in
-[docs/TOOLS.md](docs/TOOLS.md).
+[docs/tools.md](docs/tools.md).
 
 ---
 
 ## Recent additions
 
-Full history in [docs/CHANGELOG.md](docs/CHANGELOG.md).
+Full history in [docs/changelog.md](docs/changelog.md).
 
 * 12/18/2026: removed duplicate S08E09, S12E07, and S20E02 files; relabeled S20E02 as HD
 * 09/28/2026: Philip Seymour Hoffman (recovered lost episode), Edward Norton broadcast master
