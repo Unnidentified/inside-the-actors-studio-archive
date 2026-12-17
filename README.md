@@ -18,7 +18,6 @@ Discussions: [r/ForgottenTV](https://www.reddit.com/r/ForgottenTV/comments/1wem0
 
 <img width="3000" height="1686" alt="landscape" src="https://github.com/user-attachments/assets/d58c3b9f-01be-4965-ae13-012df4dbf5de" />
 
-
 ### Table of Contents
 
 - [Status](#status)
@@ -60,14 +59,11 @@ disagree.
 ├── README.md              # this file
 ├── CONTRIBUTING.md        # reporting an episode, working on the code
 ├── SECURITY.md            # reporting a problem with the tooling
-├── assets/                # artwork used in this README
 ├── itas/                  # the audit tooling
 ├── data/
 │   ├── episodes.json         # canonical episode list, parsed from the wikitext
 │   ├── wikipedia_itas.wikitext
-│   ├── drive_snapshot.json   # every file and folder in the Drive archive
-│   ├── drive_snapshot.csv
-│   └── drive_snapshot_files.txt
+│   └── drive_snapshot.json   # every file and folder in the Drive archive
 ├── tests/                 # pytest suite, including checks against real data
 ├── docs/
 │   ├── TOOLS.md              # CLI reference and conventions
@@ -90,7 +86,7 @@ pip install -e ".[dev]"
 
 itas audit                        # cross-check Wikipedia, Drive and the checklist
 itas verify-names                 # check filenames against the convention
-itas render                       # print the checklist; --write updates the post
+itas render                       # print the checklist; --write --also README.md updates both
 itas index --folder <drive-url>   # refresh the snapshot (needs GDRIVE_API_KEY)
 itas parse-wiki                   # rebuild data/episodes.json from the wikitext
 ```
@@ -480,6 +476,8 @@ Full history in [docs/CHANGELOG.md](docs/CHANGELOG.md).
 * S23E06 - Laura Dern (2)
 * S23E07 - James Burrows
 * S23E08 - Lupita Nyong'o
+
+---
 
 ## Contributing
 

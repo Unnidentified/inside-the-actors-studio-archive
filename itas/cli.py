@@ -201,16 +201,16 @@ def _replace_checklist(path: Path, checklist: str) -> None:
         raise DataError(
             f"{path} has none of the checklist headings: {', '.join(CHECKLIST_HEADINGS)}"
         )
-    body_start = text.find("\n", start) + 1
+    nl = text.find("\n", start)
+    body_start = nl + 1 if nl != -1 else len(text)
     # Stop at the next heading of the same or a higher level.
     boundary = re.compile(rf"^#{{1,{level}}}\s", re.MULTILINE)
     match = boundary.search(text, body_start)
     body_end = match.start() if match else len(text)
-    # Keep the horizontal rule that separates the checklist from what follows.
-    separator = text[body_end:]
-    if separator.lstrip().startswith("---"):
-        checklist = checklist + "\n---\n"
-    updated = text[:body_start] + "\n" + checklist + "\n" + text[body_start:body_start] + separator
+    # Keep a trailing horizontal rule that separates the checklist from what follows.
+    has_rule = text[body_start:body_end].rstrip().endswith("---")
+    trailing = "\n---\n\n" if has_rule else "\n"
+    updated = text[:body_start] + "\n" + checklist + trailing + text[body_end:]
     path.write_text(updated, encoding="utf-8")
 
 

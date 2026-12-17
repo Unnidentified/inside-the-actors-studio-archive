@@ -12,20 +12,21 @@ Open an issue with:
 * where the copy came from: broadcast, DVD, streaming rip, private collection
 * runtime, and resolution if you know it
 
-If you have the file, attach it to the issue. A maintainer saves it
-immediately, deletes the attachment from GitHub, and closes the issue once the
-file is verified and in the archive. Nothing stays hosted on GitHub.
+If you have the file, attach it to the issue. If GitHub rejects the upload by
+file type or size, share a download link in the issue instead. A maintainer
+saves it immediately, deletes any attachment from GitHub, and closes the issue
+once the file is verified and in the archive. Nothing stays hosted on GitHub.
 
 ## Adding an episode to the archive
 
-1. Save the file from the issue attachment.
+1. Save the file from the issue attachment or shared link.
 2. Name it following the convention below.
 3. Run `itas index` to refresh the snapshot, then `itas audit` to confirm the
    file is picked up and matches Wikipedia.
-4. Run `itas render --write` to regenerate the checklist in
-   `available-global.txt`.
+4. Run `itas render --write --also README.md` to regenerate the checklist in
+   `available-global.txt` and `README.md`.
 5. Add an entry to `docs/CHANGELOG.md` under today's date.
-6. Delete the attachment from the issue and close it.
+6. Delete any attachment from the issue and close it.
 
 ## Filename convention
 
@@ -86,8 +87,9 @@ itas index --folder <drive-url>      # data/drive_snapshot.{json,csv,txt}
 ```
 
 `itas index` needs `GDRIVE_API_KEY` set to a key with the Drive API enabled.
-Both commands rewrite files in place. Commit the result together with the
-changelog entry that explains it.
+It writes `drive_snapshot.json` along with `.csv` and `_files.txt` exports;
+only `drive_snapshot.json` is tracked in `data/`. Commit the refreshed JSON
+together with the changelog entry that explains it.
 
 ## Commits and pull requests
 
