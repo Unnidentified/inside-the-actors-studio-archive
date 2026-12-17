@@ -187,4 +187,4 @@ The audit checks are pure functions: data in, `Finding` objects out. File and
 network access lives in the CLI. That split keeps the test suite fast enough to
 run on every push.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a check.
+See [CONTRIBUTING.md](../CONTRIBUTING.md) for how to add a check.

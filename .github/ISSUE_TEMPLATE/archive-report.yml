@@ -1,0 +1,61 @@
+name: Archive report
+description: A duplicate, a better copy, or a file that is not what its name says
+title: "[REPORT] S__E__ - Guest"
+labels: report
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. If you have a better copy of the episode,
+        attach it to this issue instead and use the episode submission form.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong
+      options:
+        - Duplicate file
+        - Better copy available
+        - Wrong episode in this slot
+        - Wrong guest, date or season in the filename
+        - Broken or unplayable file
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: episode
+    attributes:
+      label: Season and episode
+      placeholder: S12E07
+    validations:
+      required: true
+  - type: input
+    id: guest
+    attributes:
+      label: Guest name
+      description: As listed on the Wikipedia episode list.
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Files involved
+      description: The exact filenames in the Drive archive.
+      placeholder: |
+        S12E07.DaveChappelle-2006.02.12.ITAS.SD1.mp4
+        S12E07.DaveChappelle-2006.02.12.ITAS.SD2.mp4
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: >-
+        How you checked. File sizes, hashes, mediainfo output, runtime and
+        resolution all help. Attach screenshots or text files if you have them.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything else worth knowing.
