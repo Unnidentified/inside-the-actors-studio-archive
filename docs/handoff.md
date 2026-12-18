@@ -1,0 +1,143 @@
+# Maintainer and agent handoff
+
+Operational guide for taking over this repository. Read this together with
+[agents.md](agents.md), [tools.md](tools.md), and
+[known-issues.md](known-issues.md) before making changes.
+
+## What this repository is
+
+The video archive lives in a public Google Drive folder. This repository holds:
+
+- the canonical Wikipedia episode list (`data/episodes.json` and
+  `data/wikipedia_itas.wikitext`)
+- a full snapshot of the Drive folder (`data/drive_snapshot.json`)
+- the master availability checklist (`available-global.txt`)
+- the stdlib-only `itas` package and pytest suite that cross-check all three
+
+Wikipedia wins whenever external episode guides disagree on numbering, air
+dates, or season placement.
+
+## Current state (2026-12-18)
+
+`main` is the only active branch, squash-merged through PR #10 with short
+prefixed subjects so PR numbers stay visible in GitHub commit lists.
+
+| Metric | Value |
+| --- | --- |
+| Canonical series episodes | 277 (seasons 1-23) |
+| Preserved | 225 (81.2%) |
+| Missing | 52 |
+| Specials and extras | 13 (Season 00) |
+| Video files | 284 across 238 distinct episodes |
+| Total video size | 163.4 GB |
+| Drive snapshot entries | 316 (25 folders, 291 files) |
+| Legacy filename exceptions | 32 in `itas/naming.py::LEGACY_EXCEPTIONS` |
+
+Repository settings already configured on GitHub:
+
+- squash-only merges (`PR_TITLE` + `PR_BODY`) and automatic branch deletion
+- private vulnerability reporting enabled (referenced by `SECURITY.md`)
+- labels `report` and `submission` created for the YAML issue forms in
+  `.github/ISSUE_TEMPLATE/`
+
+## Google Drive setup and permissions
+
+Root folder:
+`https://drive.google.com/drive/folders/1_3WhsWhf_AUX4JRDNHlkkrN_6O0XfL1f`
+(`Season 00` through `Season 23`, an empty `To-add` folder, plus root artwork
+and text files `poster.jpg`, `landscape.jpg`, `fanart.jpg`, `clearlogo.png`,
+`u. banner.jpg`, `inside.txt`, and `before.txt`).
+
+Folder ownership and writer access are split across accounts:
+
+- `inigo.gefaell.25@retamar.es` owns the root folder and existing files.
+- `inigo.gefaell.berenguer@gmail.com` and `inigo.gef.ber@gmail.com` have
+  `writer` access.
+
+Keep two Drive behaviors in mind:
+
+1. A `writer` account can upload new files (which count against that writer's
+   own storage quota) and rename or move existing items while keeping their
+   Drive file IDs intact.
+2. Removing a file you do not own from a shared folder unlinks it from the
+   folder instead of trashing it. The unlinked file stays in the owner's Drive
+   under `is:unorganized owner:me` until the owner trashes it.
+
+`itas index --folder <url>` walks the public folder via Drive API v3 using
+`GDRIVE_API_KEY`. It writes `drive_snapshot.json`, `drive_snapshot.csv`, and
+`drive_snapshot_files.txt`; only `data/drive_snapshot.json` is tracked in git.
+
+## Standard workflow and checks
+
+All changes land on a branch through a squash-merged pull request, authored by
+`Bannatar <107312024+Unnidentified@users.noreply.github.com>`. Keep commit and
+PR prefixes consistent (`archive:`, `docs:`, `fix:`, `feat:`, `ci:`, `chore:`,
+`test:`).
+
+Before pushing any change:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
+
+pytest                     # 120 tests
+ruff check .               # lint
+itas audit --strict        # cross-check Wikipedia, Drive, available-global.txt
+itas verify-names --strict # validate filenames against CANONICAL_RE / exemptions
+```
+
+Never hand-edit `data/episodes.json`, `data/drive_snapshot.json`, or the
+generated checklist section inside `available-global.txt`. When archive files
+change, update these manually alongside the regenerated snapshot and checklist:
+
+- `README.md` (`Status` table and `Recent additions`)
+- `available-global.txt` (line 3 summary counts and the dated Reddit log block)
+- `docs/changelog.md`
+
+See [tools.md](tools.md) for the `ffmpeg` normalization command and container
+rules (`CANONICAL_RE` only accepts `.mp4`; new `.avi` or `.mkv` files fail CI
+unless transcoded or explicitly added to `LEGACY_EXCEPTIONS`), and
+[agents.md](agents.md) for prose and attribution rules.
+
+## Open work and pending items
+
+### Issue #3: S10E14 Barbra Streisand
+
+Issue #3 is the only open issue, waiting on `nobody-else` to share a download
+link for a 700 MiB AVI XviD (`512x368`, 1h33) Bravo broadcast copy. The
+current archive holds `S10E14.BarbraStreisand-2004.03.21.ITAS.SD.mp4`
+(`400,629,344` bytes, ~51 min, `512x384`). Note that the issue title spells the
+guest `Barbara`, while Wikipedia and the archive use `BarbraStreisand`.
+
+When the link arrives:
+
+1. Download and verify the file against the attached mediainfo text.
+2. Decide whether to replace the 51-minute copy or keep both as numbered cuts.
+3. Transcode to `.mp4` with the command in [tools.md](tools.md) (or add an
+   explicit `LEGACY_EXCEPTIONS` entry if keeping the original `.avi` as-is).
+4. Upload to `Season 10` in Drive, refresh `data/drive_snapshot.json`, run
+   `itas render --write`, update `README.md`, `available-global.txt`, and
+   `docs/changelog.md`, merge via PR, close #3, and ask the contributor to
+   delete their temporary upload.
+
+### Unresolved content checks
+
+- `S04E07` vs. `S13E12` (Anthony Hopkins): `S04E07...SD1.mp4` and
+  `S13E12...SD.mp4` are byte-identical (`363,962,040` bytes). Watch both files
+  (plus `S04E07...SD2.mp4`, `133,122,220` bytes) to identify which interview
+  belongs in each slot before removing either.
+- `S15E02` (`JamesLipton-2008.11.10.ITAS.SD.mp4`, `737,148,928` bytes): filed in
+  Dave Chappelle's slot, currently downgraded to `INFO` in
+  `itas/audit.py::KNOWN_ISSUES` and pinned by a repository test. See
+  [known-issues.md](known-issues.md).
+
+### Manual GitHub and Drive cleanup
+
+- Upload `poster.jpg` as the Social Preview image under GitHub Settings ->
+  General (not exposed via the GitHub REST API).
+- From `inigo.gefaell.25@retamar.es` in Google Drive, search
+  `is:unorganized owner:me` and trash the three `SD2` duplicates unlinked on
+  2026-12-18 (`S08E09`, `S12E07`, `S20E02`, ~2.0 GB total).
+- Optionally cut release tag `v2026.12.18` on GitHub Releases for the
+  2026-12-18 archive cleanup (existing tags use `vYYYY.MM.DD`).
