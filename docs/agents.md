@@ -45,9 +45,10 @@ squash-merged subject and hide the blue `(#N)` PR link in commit lists. Aim
 for roughly 45 characters or fewer before ` (#N)` (under ~50 characters total),
 varying naturally as needed while keeping the action clear.
 
-Do not add a generated workspace footer to pull request descriptions. Write
-the description as a normal contributor would: what changed, why, and how it
-was verified.
+Do not add a generated workspace footer to pull request descriptions. Keep
+the description short and plain, a few paragraphs with no section headers:
+what changed, why, and how it was verified. Include visual evidence
+whenever it is available.
 
 When a pull request relies on inspecting video frames, mediainfo, or visual
 output (for example identifying which visit, cut, or guest is in a file by
@@ -95,6 +96,5 @@ itas render --write                          # regenerate available-global.txt
 ## Known issues
 
 `known-issues.md` in this folder lists problems that are understood but not
-fixed, including `S15E02` (a James Lipton special filed under the Dave
-Chappelle slot) and the 32 files that predate the filename convention. Read it
-before "fixing" either.
+fixed, including `S15E02` and the 32 files that predate the filename
+convention. Read it before "fixing" either.
