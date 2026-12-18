@@ -127,7 +127,7 @@ and verified against Wikipedia and the Drive snapshot in CI.
 ## Contributing
 
 Missing an episode, or have a better copy? See [CONTRIBUTING.md](CONTRIBUTING.md).
-Problems that are documented rather than fixed are in
+Documented issues are in
 [docs/known-issues.md](docs/known-issues.md).
 
 ---
