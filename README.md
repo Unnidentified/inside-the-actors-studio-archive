@@ -69,6 +69,7 @@ snapshot of the Drive folder and the checklist in
 │   ├── tools.md              # CLI reference and conventions
 │   ├── changelog.md          # archive additions, newest first
 │   ├── agents.md             # working notes for coding agents
+│   ├── handoff.md            # current state and maintainer runbook
 │   └── known-issues.md       # understood problems that are not yet fixed
 ├── .github/               # workflows, issue templates, PR template
 └── available-global.txt   # the master post, with the generated checklist
