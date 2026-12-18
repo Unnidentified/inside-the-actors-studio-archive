@@ -96,6 +96,5 @@ itas render --write                          # regenerate available-global.txt
 ## Known issues
 
 `known-issues.md` in this folder lists problems that are understood but not
-fixed, including `S15E02` (the 200th episode, Dave Chappelle hosting and
-interviewing James Lipton, so the filename keeps Lipton) and the 32 files
-that predate the filename convention. Read it before "fixing" either.
+fixed, including `S15E02` and the 32 files that predate the filename
+convention. Read it before "fixing" either.
