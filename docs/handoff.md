@@ -19,7 +19,7 @@ dates, or season placement.
 
 ## Current state (2026-12-18)
 
-`main` is the only active branch, squash-merged through PR #10 with short
+`main` is the only active branch, squash-merged through PR #11 with short
 prefixed subjects so PR numbers stay visible in GitHub commit lists.
 
 | Metric | Value |
@@ -28,9 +28,9 @@ prefixed subjects so PR numbers stay visible in GitHub commit lists.
 | Preserved | 225 (81.2%) |
 | Missing | 52 |
 | Specials and extras | 13 (Season 00) |
-| Video files | 284 across 238 distinct episodes |
-| Total video size | 163.4 GB |
-| Drive snapshot entries | 316 (25 folders, 291 files) |
+| Video files | 283 across 238 distinct episodes |
+| Total video size | 163.1 GB |
+| Drive snapshot entries | 315 (25 folders, 290 files) |
 | Legacy filename exceptions | 32 in `itas/naming.py::LEGACY_EXCEPTIONS` |
 
 Repository settings already configured on GitHub:
@@ -121,23 +121,25 @@ When the link arrives:
    `docs/changelog.md`, merge via PR, close #3, and ask the contributor to
    delete their temporary upload.
 
-### Unresolved content checks
+### Resolved content checks
 
-- `S04E07` vs. `S13E12` (Anthony Hopkins): `S04E07...SD1.mp4` and
-  `S13E12...SD.mp4` are byte-identical (`363,962,040` bytes). Watch both files
-  (plus `S04E07...SD2.mp4`, `133,122,220` bytes) to identify which interview
-  belongs in each slot before removing either.
-- `S15E02` (`JamesLipton-2008.11.10.ITAS.SD.mp4`, `737,148,928` bytes): filed in
-  Dave Chappelle's slot, currently downgraded to `INFO` in
-  `itas/audit.py::KNOWN_ISSUES` and pinned by a repository test. See
-  [known-issues.md](known-issues.md).
+- `S04E07` vs. `S13E12` (Anthony Hopkins): frame inspection on 2026-12-18
+  showed the byte-identical file is the 2007 second visit. It was removed
+  from `Season 04`, the true 1998 copy was renamed from `SD2` to plain `SD`,
+  and `S13E12` keeps the 2007 visit.
+- `S15E02` (`JamesLipton-2008.11.10.ITAS.SD.mp4`): frame inspection showed
+  the 200th episode, Dave Chappelle hosting and interviewing James Lipton.
+  The file is in the right slot and the filename stays; the guest mismatch
+  against Wikipedia is documented in [known-issues.md](known-issues.md) and
+  downgraded to `INFO` in `itas/audit.py::KNOWN_ISSUES`.
 
 ### Manual GitHub and Drive cleanup
 
 - Upload `poster.jpg` as the Social Preview image under GitHub Settings ->
   General (not exposed via the GitHub REST API).
 - From `inigo.gefaell.25@retamar.es` in Google Drive, search
-  `is:unorganized owner:me` and trash the three `SD2` duplicates unlinked on
-  2026-12-18 (`S08E09`, `S12E07`, `S20E02`, ~2.0 GB total).
+  `is:unorganized owner:me` and trash the four duplicates unlinked on
+  2026-12-18 (`S08E09`, `S12E07`, `S20E02`, and the misfiled `S04E07` SD1,
+  ~2.4 GB total).
 - Optionally cut release tag `v2026.12.18` on GitHub Releases for the
   2026-12-18 archive cleanup (existing tags use `vYYYY.MM.DD`).
