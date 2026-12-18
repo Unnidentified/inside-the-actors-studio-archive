@@ -93,8 +93,10 @@ together with the changelog entry that explains it.
 ## Commits and pull requests
 
 Every change lands through a branch and a pull request, squash merged. The
-pull request title becomes the commit subject on `main`, so keep it short and
-give it a prefix:
+pull request title becomes the commit subject on `main`, so give it a prefix
+and keep it short (roughly 45 characters or fewer before ` (#N)`, ~50 total)
+so GitHub shows the blue `(#N)` PR link at the end of the subject instead of
+truncating it:
 
 ```text
 archive: add S06E10 Philip Seymour Hoffman
@@ -111,7 +113,10 @@ else.
 The pull request description carries the detail the subject leaves out: what
 changed, why, and how it was verified. For an archive addition, say where the
 copy came from and how it compares with what was there before, for example the
-runtime against the syndicated cut.
+runtime against the syndicated cut. When a change relies on inspecting video
+frames, mediainfo, or visual output (for example resolving a misfiled copy by
+frame details), attach screenshots or frame captures in the pull request
+description as evidence.
 
 Before opening the pull request, run the checks:
 
