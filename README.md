@@ -7,7 +7,7 @@ A preservation index for *Inside the Actors Studio*: the 277 episodes of the
 Bravo and Ovation run, plus some specials and DVD extras.
 
 The videos live in a public Google Drive folder. This repository simply holds the
-index of what is in it, the tooling that checks the index, and the checklist
+index of what is in it, not the files. It contains the tooling that checks the index, and the checklist
 the archive is published against.
 
 Archive: [Google Drive public folder](https://drive.google.com/drive/folders/1_3WhsWhf_AUX4JRDNHlkkrN_6O0XfL1f?usp=drive_link)
