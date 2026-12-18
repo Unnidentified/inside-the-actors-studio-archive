@@ -47,7 +47,7 @@ from the folder owner's account.
 S{SS}E{EE}.{GuestNamePascalCase}-{YYYY.MM.DD}.ITAS.{SD|HD}[cut].mp4
 ```
 
-Example: `S06E10.PhilipSeymourHoffman-2000.10.01.ITAS.SD.mp4`
+Example: `S06E10.PhilipSeymourHoffman-2000.06.04.ITAS.SD.mp4`
 
 `itas verify-names` checks filenames against this pattern. The full rules,
 including legacy exceptions and the `ffmpeg` command for new captures, are in
