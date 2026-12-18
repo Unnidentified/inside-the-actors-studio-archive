@@ -40,9 +40,19 @@ Commits are authored and committed by Bannatar
 
 ## Pull requests
 
+Keep pull request titles short enough that GitHub does not truncate the
+squash-merged subject and hide the blue `(#N)` PR link in commit lists. Aim
+for roughly 45 characters or fewer before ` (#N)` (under ~50 characters total),
+varying naturally as needed while keeping the action clear.
+
 Do not add a generated workspace footer to pull request descriptions. Write
 the description as a normal contributor would: what changed, why, and how it
 was verified.
+
+When a pull request relies on inspecting video frames, mediainfo, or visual
+output (for example identifying which visit, cut, or guest is in a file by
+wardrobe, set, or title card), include the screenshot(s) or frame captures in
+the pull request description as evidence.
 
 ## Contributing flow
 

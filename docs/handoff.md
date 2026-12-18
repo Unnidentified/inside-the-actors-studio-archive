@@ -19,8 +19,8 @@ dates, or season placement.
 
 ## Current state (2026-12-18)
 
-`main` is the only active branch, squash-merged through PR #11 with short
-prefixed subjects so PR numbers stay visible in GitHub commit lists.
+`main` is the only active branch, squash-merged with short prefixed subjects so
+PR numbers stay visible in GitHub commit lists.
 
 | Metric | Value |
 | --- | --- |
@@ -72,7 +72,10 @@ Keep two Drive behaviors in mind:
 All changes land on a branch through a squash-merged pull request, authored by
 `Bannatar <107312024+Unnidentified@users.noreply.github.com>`. Keep commit and
 PR prefixes consistent (`archive:`, `docs:`, `fix:`, `feat:`, `ci:`, `chore:`,
-`test:`).
+`test:`), and keep PR titles short (roughly 45 characters or fewer before
+` (#N)`) so GitHub does not clip the blue `(#N)` link in commit lists. When a
+change depends on inspecting video frames or visual output, embed screenshots
+or frame captures in the PR description as evidence.
 
 Before pushing any change:
 
