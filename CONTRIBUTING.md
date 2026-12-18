@@ -1,36 +1,45 @@
 # Contributing
 
-Two ways to help: report something, or fix something.
+There are two ways to help. You can report an episode, or you can change the
+code and docs in this repo.
 
-## Reporting a missing or better copy
+## Report a missing or better episode
 
-Open an issue with:
+Open an issue and include:
 
-* the season and episode number (`S06E10`)
-* the guest name as it appears on the
-  [Wikipedia episode list](https://en.wikipedia.org/wiki/List_of_Inside_the_Actors_Studio_episodes)
-* where the copy came from: broadcast, DVD, streaming rip, private collection
-* runtime, and resolution if you know it
+- Season and episode number, like `S06E10`.
+- Guest name, as listed on the
+  [Wikipedia episode list](https://en.wikipedia.org/wiki/List_of_Inside_the_Actors_Studio_episodes).
+- Where the copy came from, for example broadcast, DVD, streaming, or a
+  private collection.
+- Runtime, and resolution if you know it.
 
-If you have the file, attach it to the issue. If GitHub rejects the upload by
-file type or size, share a download link in the issue instead. A maintainer
-saves it immediately, deletes any attachment from GitHub, and closes the issue
-once the file is verified and in the archive. Nothing stays hosted on GitHub.
+If you have the file, attach it to the issue. If GitHub rejects the upload,
+post a download link in the issue instead.
 
-## Adding an episode to the archive
+A maintainer will save the file, check it, and add it to the archive. Any
+attachment on GitHub gets deleted after that. Nothing stays hosted on GitHub.
 
-1. Save the file from the issue attachment or shared link.
-2. Name it following the convention below.
-3. Run `itas index` to refresh `data/drive_snapshot.json`, then `itas audit`
-   to confirm the file is picked up and matches Wikipedia.
-4. Run `itas render --write` to regenerate the checklist in
-   `available-global.txt`.
+## Add an episode to the archive
+
+For maintainers, once a copy is verified:
+
+1. Name the file using the convention below.
+2. Upload it to the right season folder in Drive.
+3. Refresh the snapshot and checklist:
+
+   ```bash
+   itas index --folder <drive-url>
+   itas render --write
+   ```
+
+4. Run `itas audit` and check the episode matches Wikipedia.
 5. Add an entry to `docs/changelog.md` under today's date.
 6. Delete any attachment from the issue and close it.
 
-Note on Drive permissions: removing a file you do not own from a shared
-folder unlinks it instead of trashing it. Any deletion meant to reclaim storage
-must be run from the folder owner's account.
+One Drive quirk to know: removing a file you do not own from a shared folder
+only unlinks it. It does not trash it. To actually free the space, delete it
+from the folder owner's account.
 
 ## Filename convention
 
@@ -38,89 +47,93 @@ must be run from the folder owner's account.
 S{SS}E{EE}.{GuestNamePascalCase}-{YYYY.MM.DD}.ITAS.{SD|HD}[cut].mp4
 ```
 
-`itas verify-names` enforces this pattern. See
-[docs/tools.md](docs/tools.md#filename-convention) for the full field table,
-legacy exception rules, and the `ffmpeg` normalization command for new
-captures.
+Example: `S06E10.PhilipSeymourHoffman-2000.10.01.ITAS.SD.mp4`
 
-## Working on the tooling
+`itas verify-names` checks filenames against this pattern. The full rules,
+including legacy exceptions and the `ffmpeg` command for new captures, are in
+[docs/tools.md](docs/tools.md#filename-convention).
+
+## Change the code
+
+Set up the project:
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"
+```
 
+Run the checks:
+
+```bash
 make test     # pytest
 make lint     # ruff
 make audit    # full cross-check
 ```
 
-| Module | Responsibility |
+The code lives in `itas/`. Each module does one thing:
+
+| Module | What it does |
 | --- | --- |
-| `model.py` | `Episode`, `ArchiveEntry`, `EpisodeCode`, file loading |
-| `wiki.py` | MediaWiki table parser |
-| `drive.py` | Drive API v3 client, recursive folder walk |
-| `naming.py` | Filename convention, legacy exception list |
-| `audit.py` | Cross-checks and the `Finding` model |
-| `render.py` | Generates the availability checklist |
+| `model.py` | Episode and archive data types, file loading |
+| `wiki.py` | Parses the Wikipedia episode list |
+| `drive.py` | Talks to the Drive API, walks the folder |
+| `naming.py` | Filename convention and legacy exceptions |
+| `audit.py` | Cross-checks and findings |
+| `render.py` | Builds the availability checklist |
 | `export.py` | JSON, CSV and TXT exports |
 | `cli.py` | The `itas` command |
 
-Keep the audit checks pure. They take data in and return `Finding` objects,
-with no printing or file access. The CLI does the I/O. That split keeps the
-test suite fast enough to run on every push.
+Keep audit checks pure. A check takes data in and returns `Finding` objects.
+It does not print and does not touch files. The CLI handles all input and
+output. This keeps the tests fast.
 
-### Adding a check
+To add a check:
 
 1. Write `check_something(episodes, entries) -> list[Finding]` in `audit.py`.
 2. Call it from `run_audit`.
-3. Add tests to `tests/test_audit.py` for the clean case and the dirty case.
+3. Add tests in `tests/test_audit.py`, one clean case and one dirty case.
 
-### Refreshing the data
+## Refresh the data files
 
-Both data files are committed so the repository is auditable offline:
+Both data files are committed to the repo, so anyone can audit it offline.
+Never edit them by hand. Regenerate them:
 
 ```bash
-itas parse-wiki                      # rebuild data/episodes.json from wikitext
-itas index --folder <drive-url>      # refresh data/drive_snapshot.json (also exports .csv/.txt)
+itas parse-wiki                      # rebuild data/episodes.json
+itas index --folder <drive-url>      # refresh data/drive_snapshot.json
 ```
 
 `itas index` needs `GDRIVE_API_KEY` set to a key with the Drive API enabled.
-It writes `drive_snapshot.json` along with `.csv` and `_files.txt` exports;
-only `drive_snapshot.json` is tracked in `data/`. Commit the refreshed JSON
-together with the changelog entry that explains it.
+It also writes `.csv` and `_files.txt` exports, but only
+`data/drive_snapshot.json` is tracked. Commit the refreshed JSON with the
+changelog entry that explains the change.
 
-## Commits and pull requests
+## Pull requests
 
-Every change lands through a branch and a pull request, squash merged. The
-pull request title becomes the commit subject on `main`, so give it a prefix
-and keep it short (roughly 45 characters or fewer before ` (#N)`, ~50 total)
-so GitHub shows the blue `(#N)` PR link at the end of the subject instead of
-truncating it:
+Every change goes through a branch and a pull request, squash merged. The PR
+title becomes the commit subject on `main`, so keep it short: a prefix plus a
+few words, roughly 45 characters or fewer before ` (#N)`. Longer titles get
+clipped in GitHub's commit list and hide the blue PR link.
 
 ```text
 archive: add S06E10 Philip Seymour Hoffman
 docs: refresh repository presentation
-fix: stop the audit flagging alternate cuts as duplicates
+fix: stop audit flagging alternate cuts
 ci: pin the Python matrix to 3.12
 chore: refresh the Drive snapshot
 ```
 
-Prefixes in use: `archive:` for episodes added to or removed from the
-archive, `docs:`, `fix:`, `feat:`, `ci:`, `chore:` and `test:` for everything
-else.
+Prefixes: `archive:` for episodes added or removed, then `docs:`, `fix:`,
+`feat:`, `ci:`, `chore:` and `test:` for everything else.
 
-The pull request description carries the detail the subject leaves out. Keep
-it short and plain, a few paragraphs with no section headers: what changed,
-why, and how it was verified. Include visual evidence whenever it is
-available. For an archive addition, say where the
-copy came from and how it compares with what was there before, for example the
-runtime against the syndicated cut. When a change relies on inspecting video
-frames, mediainfo, or visual output (for example resolving a misfiled copy by
-frame details), attach screenshots or frame captures in the pull request
-description as evidence.
+Keep the PR description short and plain. A few paragraphs, no section
+headers. Say what changed, why, and how you checked it. Include visual
+evidence whenever you have it. For an archive change, say where the copy came
+from and how it compares with the old one. If you identified a file by
+inspecting frames, attach the screenshots.
 
-Before opening the pull request, run the checks:
+Before opening the PR, run all four checks:
 
 ```bash
 pytest
