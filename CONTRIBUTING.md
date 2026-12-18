@@ -112,7 +112,8 @@ else.
 
 The pull request description carries the detail the subject leaves out. Keep
 it short and plain, a few paragraphs with no section headers: what changed,
-why, and how it was verified. For an archive addition, say where the
+why, and how it was verified. Include visual evidence whenever it is
+available. For an archive addition, say where the
 copy came from and how it compares with what was there before, for example the
 runtime against the syndicated cut. When a change relies on inspecting video
 frames, mediainfo, or visual output (for example resolving a misfiled copy by

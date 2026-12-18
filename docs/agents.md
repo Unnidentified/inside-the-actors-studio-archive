@@ -47,7 +47,8 @@ varying naturally as needed while keeping the action clear.
 
 Do not add a generated workspace footer to pull request descriptions. Keep
 the description short and plain, a few paragraphs with no section headers:
-what changed, why, and how it was verified.
+what changed, why, and how it was verified. Include visual evidence
+whenever it is available.
 
 When a pull request relies on inspecting video frames, mediainfo, or visual
 output (for example identifying which visit, cut, or guest is in a file by
