@@ -9,6 +9,7 @@
 ***NOTE: Episode numbering, dates, seasons, and positioning are prioritized based on this*** [*Wikipedia List of Inside the Actors Studio episodes*](https://en.wikipedia.org/wiki/List_of_Inside_the_Actors_Studio_episodes)*.* ***This repo, the posts and the Google Drive archive are updated regularly (well... from time to time), revised for inconsistencies in naming, and when I find or I'm reached out by people with new episodes, I try to add them as quickly as possible.***
 
 >**12/18/2026.**  
+• Removed the misfiled 2007 Anthony Hopkins copy from S04E07 and renamed the true 1998 copy without the cut suffix. S13E12 keeps the 2007 visit.
 • Removed duplicate `SD2` copies for S08E09, S12E07, and S20E02, renamed the surviving S08E09 and S12E07 files, and relabeled S20E02 as `HD`.
 
 ‎ ‎ ‎ ‎ ‎-------------------

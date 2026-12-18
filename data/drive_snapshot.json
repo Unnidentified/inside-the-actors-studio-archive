@@ -420,24 +420,14 @@
     "modified_time": "2026-05-11T14:22:10.185Z"
   },
   {
-    "id": "1O74YAXUWXayG4Hg0JfYssKitCjbhryXS",
-    "name": "S04E07.AnthonyHopkins-1998.10.04.ITAS.SD1.mp4",
-    "path": "Season 04/S04E07.AnthonyHopkins-1998.10.04.ITAS.SD1.mp4",
-    "is_directory": false,
-    "mime_type": "video/mp4",
-    "size_bytes": 363962040,
-    "size_formatted": "347.10 MB",
-    "modified_time": "2026-05-11T14:22:20.345Z"
-  },
-  {
     "id": "1-gsctvNUi1ZxGCDZxRoGSo5xext8uaHJ",
-    "name": "S04E07.AnthonyHopkins-1998.10.04.ITAS.SD2.mp4",
-    "path": "Season 04/S04E07.AnthonyHopkins-1998.10.04.ITAS.SD2.mp4",
+    "name": "S04E07.AnthonyHopkins-1998.10.04.ITAS.SD.mp4",
+    "path": "Season 04/S04E07.AnthonyHopkins-1998.10.04.ITAS.SD.mp4",
     "is_directory": false,
     "mime_type": "video/mp4",
     "size_bytes": 133122220,
     "size_formatted": "126.96 MB",
-    "modified_time": "2026-05-11T14:22:22.800Z"
+    "modified_time": "2026-12-18T07:43:22.126Z"
   },
   {
     "id": "1x5gc7Zm7aXLERJTfqwmcxIMYUe397bQA",

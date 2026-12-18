@@ -9,6 +9,10 @@ the day the Drive folder changed.
 
 ### Removed
 
+* The misfiled 2007 Anthony Hopkins copy from S04E07. Frame inspection
+  showed the byte-identical S04E07 SD1 and S13E12 file is the 2007 second
+  visit, and the S04E07 SD2 file is the true 1998 copy, renamed without the
+  cut suffix.
 * Duplicate `SD2` copies for S08E09 (Sarah Jessica Parker), S12E07 (Dave
   Chappelle), and S20E02 (Cast of How I Met Your Mother), freeing roughly
   2.0 GB across the archive.

@@ -92,8 +92,9 @@ class AuditReport:
 #: the underlying question is still open. Remove an entry once it is fixed.
 KNOWN_ISSUES: dict[tuple[str, str], str] = {
     ("guest-mismatch", "S15E02"): (
-        "the file is a James Lipton tribute special filed under the "
-        "Dave Chappelle slot; see docs/known-issues.md"
+        "the 200th episode: Dave Chappelle hosts and interviews "
+        "James Lipton, so the filename names Lipton while Wikipedia "
+        "lists Chappelle; see docs/known-issues.md"
     ),
 }
 
