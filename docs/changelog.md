@@ -5,6 +5,17 @@ Archive additions and tooling changes, newest first. The format follows
 rather than versioned: archive update entries match a release tag named after
 the day the Drive folder changed.
 
+## [2026-12-26]
+
+### Added
+
+* The full broadcast cut of S10E14 (Barbra Streisand), shared by
+  nobody-else in issue #3. It runs 1h33 with opening titles, the extended
+  introduction and the full Q&A, against 51 minutes for the copy already in
+  the archive. Transcoded to H.264/AAC and added as
+  `S10E14.BarbraStreisand-2004.03.21.ITAS.SD1.mp4` alongside the shorter
+  copy.
+
 ## [2026-12-18]
 
 ### Removed
