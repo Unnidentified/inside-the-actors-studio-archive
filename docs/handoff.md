@@ -48,6 +48,12 @@ Root folder:
 and text files `poster.jpg`, `landscape.jpg`, `fanart.jpg`, `clearlogo.png`,
 `u. banner.jpg`, `inside.txt`, and `before.txt`).
 
+Internet Archive mirror:
+`https://archive.org/details/inside-the-actors-studio-1994-2018`
+(mirrors all 284 `Season 00` through `Season 23` video files plus `poster.jpg`
+as `Item Image`, `clearlogo.png`, `fanart.jpg`, `landscape.jpg`, and
+`u. banner.jpg`).
+
 Folder ownership and writer access are split across accounts:
 
 - `inigo.gefaell.25@retamar.es` owns the root folder and existing files.

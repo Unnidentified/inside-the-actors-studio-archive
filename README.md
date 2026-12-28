@@ -6,11 +6,13 @@
 A preservation index for *Inside the Actors Studio*: the 277 episodes of the
 Bravo and Ovation run, plus some specials and DVD extras.
 
-The videos live in a public Google Drive folder. This repository simply holds the
-index of what is in it, not the files. It contains the tooling that checks the index, and the checklist
+The videos live in a public Google Drive folder and are mirrored on the
+Internet Archive. This repository simply holds the index of what is in it, not
+the files. It contains the tooling that checks the index, and the checklist
 the archive is published against.
 
-Archive: [Google Drive public folder](https://drive.google.com/drive/folders/1_3WhsWhf_AUX4JRDNHlkkrN_6O0XfL1f?usp=drive_link)
+Archive: [Google Drive public folder](https://drive.google.com/drive/folders/1_3WhsWhf_AUX4JRDNHlkkrN_6O0XfL1f?usp=drive_link),
+[Internet Archive mirror](https://archive.org/details/inside-the-actors-studio-1994-2018)
 
 Discussions: [r/ForgottenTV](https://www.reddit.com/r/ForgottenTV/comments/1wem0ga/inside_the_actors_studio_1994_an_almost_complete/),
 [r/DHExchange](https://www.reddit.com/r/DHExchange/comments/1wem2qq/inside_the_actors_studio_1994_an_almost_complete/),
