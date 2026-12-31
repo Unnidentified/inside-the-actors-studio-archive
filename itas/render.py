@@ -1,7 +1,8 @@
 """Render the availability checklist from an audit result.
 
-The checklist in ``available-global.txt`` is generated, not hand-maintained.
-Keeping it derived from the archive snapshot stops the list from drifting.
+The checklists in ``docs/episodes.md`` and ``available-global.txt`` are
+generated, not hand-maintained. Keeping them derived from the archive snapshot
+stops the list from drifting.
 """
 
 from __future__ import annotations

@@ -29,6 +29,11 @@ def tracking_text(repo_root):
     return (repo_root / "available-global.txt").read_text(encoding="utf-8")
 
 
+@pytest.fixture(scope="module")
+def episodes_doc_text(repo_root):
+    return (repo_root / "docs" / "episodes.md").read_text(encoding="utf-8")
+
+
 class TestCommittedData:
     def test_episode_list_matches_wikipedia_snapshot(self, episodes, wikitext):
         from itas.wiki import parse_episodes
@@ -59,6 +64,18 @@ class TestAuditOnRealData:
 
     def test_tracking_document_is_consistent(self, episodes, archive, tracking_text):
         report = run_audit(episodes, archive, tracking_text)
+        tracking_errors = [
+            f for f in report.errors if f.code.startswith("tracking-")
+        ]
+        assert tracking_errors == []
+
+    def test_episodes_doc_matches_rendered_checklist(
+        self, episodes, archive, episodes_doc_text
+    ):
+        from itas.render import render_checklist
+
+        assert episodes_doc_text == render_checklist(episodes, archive)
+        report = run_audit(episodes, archive, episodes_doc_text)
         tracking_errors = [
             f for f in report.errors if f.code.startswith("tracking-")
         ]

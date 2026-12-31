@@ -84,13 +84,14 @@ downgraded to INFO in `itas/audit.py::KNOWN_ISSUES` so CI stays green.
 
 ## Data files are generated
 
-`data/episodes.json`, `data/drive_snapshot.json` and the availability
-checklist in `available-global.txt` are all generated. Do not hand-edit them:
+`data/episodes.json`, `data/drive_snapshot.json`, `docs/episodes.md` and the
+availability checklist in `available-global.txt` are all generated. Do not
+hand-edit them:
 
 ```bash
 itas parse-wiki                              # rebuild data/episodes.json
 itas index --folder <drive-url>              # rebuild the snapshot (needs GDRIVE_API_KEY)
-itas render --write                          # regenerate available-global.txt
+itas render --write                          # regenerate docs/episodes.md and available-global.txt
 ```
 
 ## Known issues

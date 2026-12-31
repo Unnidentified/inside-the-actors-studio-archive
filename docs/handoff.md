@@ -11,7 +11,7 @@ The video archive lives in a public Google Drive folder. This repository holds:
 - the canonical Wikipedia episode list (`data/episodes.json` and
   `data/wikipedia_itas.wikitext`)
 - a full snapshot of the Drive folder (`data/drive_snapshot.json`)
-- the master availability checklist (`available-global.txt`)
+- the clean episode checklist (`docs/episodes.md`) and master post (`available-global.txt`)
 - the stdlib-only `itas` package and pytest suite that cross-check all three
 
 Wikipedia wins whenever external episode guides disagree on numbering, air
@@ -96,9 +96,10 @@ itas audit --strict        # cross-check Wikipedia, Drive, available-global.txt
 itas verify-names --strict # validate filenames against CANONICAL_RE / exemptions
 ```
 
-Never hand-edit `data/episodes.json`, `data/drive_snapshot.json`, or the
-generated checklist section inside `available-global.txt`. When archive files
-change, update these manually alongside the regenerated snapshot and checklist:
+Never hand-edit `data/episodes.json`, `data/drive_snapshot.json`,
+`docs/episodes.md`, or the generated checklist section inside
+`available-global.txt`. When archive files change, update these manually
+alongside the regenerated snapshot and checklist:
 
 - `README.md` (`Status` table and `Recent additions`)
 - `available-global.txt` (line 3 summary counts and the dated Reddit log block)

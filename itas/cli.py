@@ -31,6 +31,7 @@ from .wiki import parse_episodes
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_DATA = REPO_ROOT / "data"
 DEFAULT_TRACKING = REPO_ROOT / "available-global.txt"
+DEFAULT_EPISODES_DOC = REPO_ROOT / "docs" / "episodes.md"
 
 #: Headings that introduce the generated checklist. The master post uses the
 #: first; the README uses the second.
@@ -82,7 +83,7 @@ def build_parser() -> argparse.ArgumentParser:
     render.add_argument(
         "--write",
         action="store_true",
-        help="rewrite the checklist section of the tracking document in place",
+        help="write docs/episodes.md and rewrite the checklist in available-global.txt",
     )
     render.add_argument(
         "--also",
@@ -172,11 +173,13 @@ def cmd_render(args: argparse.Namespace) -> int:
     episodes, entries = load_inputs(args.data_dir)
     checklist = render_checklist(episodes, entries)
     targets = list(args.also)
-    if args.write:
-        targets.insert(0, DEFAULT_TRACKING)
-    if not targets:
+    if not args.write and not targets:
         print(checklist, end="")
         return 0
+    if args.write:
+        DEFAULT_EPISODES_DOC.write_text(checklist, encoding="utf-8")
+        print(f"Wrote the checklist to {DEFAULT_EPISODES_DOC}", file=sys.stderr)
+        targets.insert(0, DEFAULT_TRACKING)
     for target in targets:
         _replace_checklist(target, checklist)
         print(f"Rewrote the checklist in {target}", file=sys.stderr)
