@@ -26,7 +26,7 @@ def archive(repo_root):
 
 @pytest.fixture(scope="module")
 def tracking_text(repo_root):
-    return (repo_root / "available-global.txt").read_text(encoding="utf-8")
+    return (repo_root / "reddit-post.txt").read_text(encoding="utf-8")
 
 
 @pytest.fixture(scope="module")

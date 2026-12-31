@@ -8,7 +8,7 @@ Include visual evidence whenever it is available.
 Keep the PR title short (roughly 45 characters or fewer before ` (#N)`)
 so the blue PR number stays visible on `main`.
 Generated files (`data/episodes.json`, `data/drive_snapshot.json`,
-`available-global.txt`) were regenerated with the `itas` commands,
+`docs/episodes.md`, `reddit-post.txt`) were regenerated with the `itas` commands,
 not edited by hand.
 -->
 
