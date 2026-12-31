@@ -23,12 +23,9 @@ Discussions: [r/ForgottenTV](https://www.reddit.com/r/ForgottenTV/comments/1wem0
 ### Table of Contents
 
 - [Status](#status)
-- [Repository layout](#repository-layout)
-- [Using the tooling](#using-the-tooling)
 - [Recent additions](#recent-additions)
 - [Availability checklist](#availability-checklist)
 - [Contributing](#contributing)
-- [Licence](#licence)
 
 ---
 
@@ -51,53 +48,6 @@ Wikipedia, Wikipedia wins.
 `itas audit` produces these numbers. It compares the Wikipedia listing, a
 snapshot of the Drive folder and the checklist in
 [docs/episodes.md](docs/episodes.md), and fails if the three disagree.
-
----
-
-## Repository layout
-
-```text
-.
-├── README.md              # this file
-├── CONTRIBUTING.md        # reporting an episode, working on the code
-├── SECURITY.md            # reporting a problem with the tooling
-├── itas/                  # the audit tooling
-├── data/
-│   ├── episodes.json         # canonical episode list, parsed from the wikitext
-│   ├── wikipedia_itas.wikitext
-│   └── drive_snapshot.json   # every file and folder in the Drive archive
-├── tests/                 # pytest suite, including checks against real data
-├── docs/
-│   ├── episodes.md           # clean episode availability checklist (generated)
-│   ├── tools.md              # CLI reference and conventions
-│   ├── changelog.md          # archive additions, newest first
-│   ├── agents.md             # working notes for coding agents
-│   ├── handoff.md            # current state and maintainer runbook
-│   └── known-issues.md       # understood problems that are not yet fixed
-├── .github/               # workflows, issue templates, PR template
-└── available-global.txt   # personal master post draft, with generated checklist
-```
-
-The episode list and Drive snapshot are committed, so the repository can be
-audited without network access or credentials.
-
----
-
-## Using the tooling
-
-```bash
-pip install -e ".[dev]"
-
-itas audit                        # cross-check Wikipedia, Drive and the checklist
-itas verify-names                 # check filenames against the convention
-itas render                       # print the checklist; --write updates docs/episodes.md and available-global.txt
-itas index --folder <drive-url>   # refresh the snapshot (needs GDRIVE_API_KEY)
-itas parse-wiki                   # rebuild data/episodes.json from the wikitext
-```
-
-`itas audit` exits non-zero when something is inconsistent, so it can run in
-CI unchanged. Command reference, filename convention and data model are in
-[docs/tools.md](docs/tools.md).
 
 ---
 
@@ -136,7 +86,5 @@ Documented issues are in
 
 ---
 
-## Licence
-
-The tooling is MIT licensed. The episodes are not distributed here and remain
+> The tooling is [MIT licensed](https://github.com/Unnidentified/inside-the-actors-studio-archive/blob/main/LICENSE). The episodes are not distributed here and remain
 the property of their respective rights holders.
