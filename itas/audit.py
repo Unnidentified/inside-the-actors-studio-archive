@@ -19,6 +19,7 @@ from enum import Enum
 
 from .model import ArchiveEntry, Episode, EpisodeCode, group_by_code, iter_files
 from .naming import check_entries, guest_matches_filename, stale_exceptions
+from .render import EPISODE_NOTES
 
 
 class Severity(str, Enum):
@@ -316,7 +317,11 @@ def check_tracking_document(
                 )
             continue
 
-        if entry.guest != episode.guest:
+        tracked_guest = entry.guest
+        note = EPISODE_NOTES.get(str(entry.code))
+        if note and tracked_guest.endswith(f" ({note})"):
+            tracked_guest = tracked_guest[: -(len(note) + 3)]
+        if tracked_guest != episode.guest:
             findings.append(
                 Finding(
                     Severity.WARNING,

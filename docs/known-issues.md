@@ -24,6 +24,23 @@ The audit reports the guest mismatch as `INFO` rather than `ERROR` so CI stays
 green. `tests/test_repository.py::test_only_the_known_s15e02_mismatch_remains`
 pins it, so a second mismatch cannot slip in unnoticed.
 
+## Partial episodes
+
+Status: accepted, noted inline via `itas/render.py::EPISODE_NOTES`.
+
+These episodes are counted as preserved because a playable copy is in the
+archive, but the copy is incomplete:
+
+| Episode | File | Note |
+| --- | --- | --- |
+| S01E02 (Alec Baldwin) | `S01E02.AlecBaldwin-1994.06.18.ITAS.SD-incomplete.mp4` | Partial capture, listed in `LEGACY_EXCEPTIONS` |
+| S22E06 (Kristen Wiig) | `S22E06.KristenWiig-2017.12.21.ITAS.SD.mp4` | Partial copy, flagged by u/GrigioGuy |
+
+`itas render` appends `(partial)` after the guest name in `docs/episodes.md`
+and `reddit-post.txt`, and `itas audit` strips that exact suffix before
+comparing against Wikipedia. Replace the note (and remove the entry from
+`EPISODE_NOTES`) once a complete copy is archived.
+
 ## Legacy filenames that predate the naming convention
 
 Status: accepted, documented in `itas/naming.py` under `LEGACY_EXCEPTIONS`.
