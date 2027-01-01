@@ -50,7 +50,7 @@ Full rewrite history in [docs/changelog.md](docs/changelog.md).
 ---
 
 ## Contributing
-• Missing an episode, or have a better copy? See [CONTRIBUTING.md](CONTRIBUTING.md) (see [docs/known-issues.md](docs/known-issues.md)).
+• Missing an episode, or have a better copy? Read [CONTRIBUTING.md](CONTRIBUTING.md) (see also: [issues](docs/known-issues.md)).
 
 ---
 
