@@ -5,6 +5,15 @@ Archive additions and tooling changes, newest first. The format follows
 rather than versioned: archive update entries match a release tag named after
 the day the Drive folder changed.
 
+## [2027-01-01]
+
+### Added
+
+* S03E05 (Christopher Reeve), shared by u/GrigioGuy. Film&Arts broadcast
+  capture (`1920x1080` pillarboxed 4:3, progressive H.264/AAC, 59m30s,
+  hardcoded Spanish subtitles), added as
+  `S03E05.ChristopherReeve-1996.04.07.ITAS.HD.mp4`.
+
 ## [2026-12-26]
 
 ### Added

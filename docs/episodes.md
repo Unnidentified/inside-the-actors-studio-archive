@@ -53,7 +53,7 @@
 * ~~S03E02 - Norman Jewison~~
 * ~~S03E03 - Nathan Lane~~
 * S03E04 - Anjelica Huston
-* ~~S03E05 - Christopher Reeve~~
+* S03E05 - Christopher Reeve
 * ~~S03E06 - Matt Dillon~~
 * S03E07 - Tommy Lee Jones
 * ~~S03E08 - Mike Nichols~~

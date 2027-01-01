@@ -1,6 +1,6 @@
 ‎‎ㅤ
 
-# Available Episodes (225 / 277, 81.2% Complete):
+# Available Episodes (226 / 277, 81.6% Complete):
 
 **- Google Drive:** [drive/InsideTheActorsStudio](http://drive.google.com/drive/folders/1_3WhsWhf_AUX4JRDNHlkkrN_6O0XfL1f?usp=drive_link) (much faster than Internet Archive, depending on where you live)
 
@@ -17,6 +17,8 @@
 ㅤ
 
 >**01/01/2027**  
+• \[S03E05\] Added Christopher Reeve (Film&Arts broadcast, 1080p, Spanish subtitles).  
+**Credits to** u/GrigioGuy for sharing this.  
 • Restore posts across reddit (again) after having account wrongly flagged by Reddit's filters.  
 • Restore landscape.jpg and poster.jpg images with better colours.
 
@@ -177,7 +179,7 @@ Restored posts across reddit. First a YouTube channel got taken down, now my thr
 * ~~S03E02 - Norman Jewison~~
 * ~~S03E03 - Nathan Lane~~
 * S03E04 - Anjelica Huston
-* ~~S03E05 - Christopher Reeve~~
+* S03E05 - Christopher Reeve
 * ~~S03E06 - Matt Dillon~~
 * S03E07 - Tommy Lee Jones
 * ~~S03E08 - Mike Nichols~~
@@ -484,4 +486,3 @@ Restored posts across reddit. First a YouTube channel got taken down, now my thr
 * S23E07 - James Burrows
 * S23E08 - Lupita Nyong'o
 
-ㅤ
