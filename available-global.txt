@@ -2,17 +2,17 @@
 
 # Available Episodes (225 / 277, 81.2% Complete):
 
-**- Google Drive:** [drive / folders / Inside the Actors Studio](http://drive.google.com/drive/folders/1_3WhsWhf_AUX4JRDNHlkkrN_6O0XfL1f?usp=drive_link) (much faster than Internet Archive, depending on where you live)
+**- Google Drive:** [drive/InsideTheActorsStudio](http://drive.google.com/drive/folders/1_3WhsWhf_AUX4JRDNHlkkrN_6O0XfL1f?usp=drive_link) (much faster than Internet Archive, depending on where you live)
 
 **- Internet Archive:** [archive.org/details/inside-the-actors-studio-1994-2018](https://archive.org/details/inside-the-actors-studio-1994-2018)
 
 **- Reddit Posts:** r/lostmedia, r/ForgottenTV, r/DHExchange, r/acting, r/90sTelevision, r/ClassicTV
 
-Deleted posts due to a Reddit Filter Account issue: [r/lostmedia](https://www.reddit.com/r/lostmedia/s/XzP4yb9H9e), [r/ForgottenTV](https://www.reddit.com/r/ForgottenTV/s/FeZeZGaPod), [r/DHExchange](https://www.reddit.com/r/DHExchange/s/ZEs6ZdWYaH), [r/acting](https://www.reddit.com/r/acting/s/SaxhLvBRQr), [r/90sTelevision](https://www.reddit.com/r/90sTelevision/s/QKz68LSYxf), [r/ClassicTV](https://www.reddit.com/r/ClassicTV/s/8kZpsDjCGo)
+(Old) Deleted posts due to a Reddit Filter Account issue: [r/lostmedia](https://www.reddit.com/r/lostmedia/s/XzP4yb9H9e), [r/ForgottenTV](https://www.reddit.com/r/ForgottenTV/s/FeZeZGaPod), [r/DHExchange](https://www.reddit.com/r/DHExchange/s/ZEs6ZdWYaH), [r/acting](https://www.reddit.com/r/acting/s/SaxhLvBRQr), [r/90sTelevision](https://www.reddit.com/r/90sTelevision/s/QKz68LSYxf), [r/ClassicTV](https://www.reddit.com/r/ClassicTV/s/8kZpsDjCGo)
 
 ***NOTE: Episode numbering, dates, seasons, and positioning are prioritized based on this*** [*wikipedia list of Inside the Actors Studio episodes*](https://en.wikipedia.org/wiki/List_of_Inside_the_Actors_Studio_episodes)*.* ***This repo, the posts and the Google Drive/ IA archives are updated regularly (well really, it's when I have time) (revised for inconsistencies in naming, etc). Whenever I find missing episodes or people reach out with new ones, I try to add them as quickly as possible.***
 
-**- Backup & Contributions ->** contribute through [unnidentified / inside-the-actors-studio-archive](https://github.com/Unnidentified/inside-the-actors-studio-archive) (star or bookmark this link, it won't be taken down) or just drop files here in the comments if you have some missing episodes you wanna share. I would greatly appreciate it! (so would people)
+**- Backup & Contributions ->** contribute through [unnidentified/inside-the-actors-studio-archive](https://github.com/Unnidentified/inside-the-actors-studio-archive) (star or bookmark this link, it won't be taken down) or just drop files here in the comments if you have some missing episodes you wanna share. I would greatly appreciate it! (so would people)
 
 ㅤ
 
@@ -51,14 +51,14 @@ Restored posts across reddit. First a YouTube channel got taken down, now my thr
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
->**09/06/2026.**  
+>**09/06/2026**  
 • \[S03E11\] Added Anthony Quinn's episode 11 from season 03.  
 • \[S12E03\] Added Queen Latifah's episode 03 (Russian Dub) from season 12.  
 **Credits to** u/Z3ppelinDude93 for finding and sharing these.
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
->**08/27/2026.**  
+>**08/27/2026**  
 **•** \[S01E12\] Added Sydney Pollack's episode 12 from season 01.  
 **•** \[S04E10\] Added Jack Lemmon's episode 10 from season 04.  
 **•** \[S05E11\] Added Jennifer Jason Leigh's episode 11 from season 05.  
@@ -76,7 +76,7 @@ Restored posts across reddit. First a YouTube channel got taken down, now my thr
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
->**05/23/2026.**  
+>**05/23/2026**  
 **•** \[S07E01\] Added Bernadette Peters's episode 01 from season 07.  
 **•** \[S07E15\] Added higher quality cuts of Robin Williams's episode 15 from season 07.  
 **•** \[S11E22\] Added extra cuts of Elton John's episode 22 from season 11.  
@@ -87,7 +87,7 @@ Restored posts across reddit. First a YouTube channel got taken down, now my thr
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
->**03/01/2026.**  
+>**03/01/2026**  
 **•** \[S01E06\] Added Sally Field's episode 06 from season 01.  
 **•** \[S01E07\] Added a higher quality cut of Dennis Hopper's episode 07 from season 01.  
 **•** \[S01E11\] Added Neil Simon's episode 11 from season 01.  
@@ -100,7 +100,7 @@ Restored posts across reddit. First a YouTube channel got taken down, now my thr
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
->**01/07/2026.**  
+>**01/07/2026**  
 **•** \[S02E01\] Added Lee Grant's episode 01 from season 02.  
 **•** \[S03E07\] Added Tommy Lee Jones's episode 07 from season 03.  
 **•** \[S09E08\] Added Edward Norton's episode 08 from season 09.  
@@ -109,14 +109,14 @@ Restored posts across reddit. First a YouTube channel got taken down, now my thr
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
->**12/23/2025.**  
-**•** \[S03E09\] Added Julia Roberts’s episode 09 from season 03. (lost media)  
+>**12/23/2025**  
+**•** \[S03E09\] Added Julia Roberts’s episode 09 from season 03.  
 **•** \[S22E06\] Added Kristen Wiig’s episode 06 from season 22.
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
->**12/17/2025.**  
-[https://drive.google.com/drive/folders/1\_3WhsWhf\_AUX4JRDNHlkkrN\_6O0XfL1f?usp=drive\_link](https://drive.google.com/drive/folders/1_3WhsWhf_AUX4JRDNHlkkrN_6O0XfL1f?usp=drive_link) \- From the time of this edit to 1h and 20m it will be completely uploaded. I've already posted it to r/lostmedia (post now deleted), r/ForgottenTV ([post](https://www.reddit.com/r/ForgottenTV/comments/1wem0ga/inside_the_actors_studio_1994_an_almost_complete/)) and r/DHExchange. ([post](https://www.reddit.com/r/DHExchange/comments/1wem2qq/inside_the_actors_studio_1994_an_almost_complete/)), and to r/acting ([post](https://www.reddit.com/r/acting/comments/1wenhsn/inside_the_actors_studio_1994_an_almost_complete/))
+>**12/17/2025**  
+[https://drive.google.com/drive/folders/1\_3WhsWhf\_AUX4JRDNHlkkrN\_6O0XfL1f?usp=drive\_link](https://drive.google.com/drive/folders/1_3WhsWhf_AUX4JRDNHlkkrN_6O0XfL1f?usp=drive_link) \- From the time of this edit to 1h and 20m it will be completely uploaded. Posted it to r/lostmedia ([post](https://www.reddit.com/r/lostmedia/s/XzP4yb9H9e)), r/ForgottenTV ([post](https://www.reddit.com/r/ForgottenTV/comments/1wem0ga/inside_the_actors_studio_1994_an_almost_complete/)) and r/DHExchange. ([post](https://www.reddit.com/r/DHExchange/comments/1wem2qq/inside_the_actors_studio_1994_an_almost_complete/)), and to r/acting ([post](https://www.reddit.com/r/acting/comments/1wenhsn/inside_the_actors_studio_1994_an_almost_complete/)).
 
 ‎ ‎
 
