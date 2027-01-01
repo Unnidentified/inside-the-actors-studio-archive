@@ -50,15 +50,15 @@ Drive root folder:
 `https://drive.google.com/drive/folders/1_3WhsWhf_AUX4JRDNHlkkrN_6O0XfL1f`
 (`Season 00` through `Season 23`, an empty `To-add` folder, plus root artwork
 and text files `poster.jpg`, `landscape.jpg`, `fanart.jpg`, `clearlogo.png`,
-`u. banner.jpg`, `inside.txt`, and `before.txt`).
+`u. banner.jpg`, `inside.txt`, and `original-contents.txt`).
 
 Internet Archive mirror:
 `https://archive.org/details/inside-the-actors-studio-1994-2018`
 (mirrors all 286 `Season 00` through `Season 23` video files plus `poster.jpg`
 as `Item Image`, `clearlogo.png`, `fanart.jpg`, `landscape.jpg`,
-`u. banner.jpg`, and `inside.txt`). Note that IA counts `6` leftover
-`history/files/...~1~` backup copies (~6.7 GiB) from upload retries and
-divides by `1024^3` while labeling the total `GB`.
+`u. banner.jpg`, `inside.txt`, and `original-contents.txt`). Note that IA counts
+leftover `history/files/` backup copies (~6.7 GiB) from retries, refreshes,
+and renames, and divides by `1024^3` while labeling the total `GB`.
 
 Folder ownership and writer access on Drive are split across accounts:
 
