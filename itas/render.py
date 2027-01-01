@@ -1,6 +1,6 @@
 """Render the availability checklist from an audit result.
 
-The checklists in ``docs/episodes.md`` and ``available-global.txt`` are
+The checklists in ``docs/episodes.md`` and ``reddit-post.txt`` are
 generated, not hand-maintained. Keeping them derived from the archive snapshot
 stops the list from drifting.
 """

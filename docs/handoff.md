@@ -11,7 +11,7 @@ The video archive lives in a public Google Drive folder. This repository holds:
 - the canonical Wikipedia episode list (`data/episodes.json` and
   `data/wikipedia_itas.wikitext`)
 - a full snapshot of the Drive folder (`data/drive_snapshot.json`)
-- the clean episode checklist (`docs/episodes.md`) and master post (`available-global.txt`)
+- the clean episode checklist (`docs/episodes.md`) and master post (`reddit-post.txt`)
 - the stdlib-only `itas` package and pytest suite that cross-check all three
 
 Wikipedia wins whenever external episode guides disagree on numbering, air
@@ -92,17 +92,17 @@ pip install -e ".[dev]"
 
 pytest                     # 120 tests
 ruff check .               # lint
-itas audit --strict        # cross-check Wikipedia, Drive, available-global.txt
+itas audit --strict        # cross-check Wikipedia, Drive, reddit-post.txt
 itas verify-names --strict # validate filenames against CANONICAL_RE / exemptions
 ```
 
 Never hand-edit `data/episodes.json`, `data/drive_snapshot.json`,
 `docs/episodes.md`, or the generated checklist section inside
-`available-global.txt`. When archive files change, update these manually
+`reddit-post.txt`. When archive files change, update these manually
 alongside the regenerated snapshot and checklist:
 
 - `README.md` (`Status` table and `Recent additions`)
-- `available-global.txt` (line 3 summary counts and the dated Reddit log block)
+- `reddit-post.txt` (line 3 summary counts and the dated Reddit log block)
 - `docs/changelog.md`
 
 See [tools.md](tools.md) for the `ffmpeg` normalization command and container
@@ -127,7 +127,7 @@ When the link arrives:
 3. Transcode to `.mp4` with the command in [tools.md](tools.md) (or add an
    explicit `LEGACY_EXCEPTIONS` entry if keeping the original `.avi` as-is).
 4. Upload to `Season 10` in Drive, refresh `data/drive_snapshot.json`, run
-   `itas render --write`, update `README.md`, `available-global.txt`, and
+   `itas render --write`, update `README.md`, `reddit-post.txt`, and
    `docs/changelog.md`, merge via PR, close #3, and ask the contributor to
    delete their temporary upload.
 

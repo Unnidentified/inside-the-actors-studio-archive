@@ -6,7 +6,7 @@ help:
 	@echo "make lint     run ruff"
 	@echo "make audit    cross-check Wikipedia, Drive and the tracking post"
 	@echo "make names    verify archive filenames against the convention"
-	@echo "make render   regenerate docs/episodes.md and the checklist in available-global.txt"
+	@echo "make render   regenerate docs/episodes.md and the checklist in reddit-post.txt"
 	@echo "make index    refresh the Drive snapshot (needs GDRIVE_API_KEY)"
 
 install:

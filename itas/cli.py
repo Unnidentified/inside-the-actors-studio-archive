@@ -30,7 +30,7 @@ from .wiki import parse_episodes
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_DATA = REPO_ROOT / "data"
-DEFAULT_TRACKING = REPO_ROOT / "available-global.txt"
+DEFAULT_TRACKING = REPO_ROOT / "reddit-post.txt"
 DEFAULT_EPISODES_DOC = REPO_ROOT / "docs" / "episodes.md"
 
 #: Headings that introduce the generated checklist. The master post uses the
@@ -83,7 +83,7 @@ def build_parser() -> argparse.ArgumentParser:
     render.add_argument(
         "--write",
         action="store_true",
-        help="write docs/episodes.md and rewrite the checklist in available-global.txt",
+        help="write docs/episodes.md and rewrite the checklist in reddit-post.txt",
     )
     render.add_argument(
         "--also",
