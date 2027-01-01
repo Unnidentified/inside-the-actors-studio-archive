@@ -3111,8 +3111,8 @@
   },
   {
     "id": "1BiR37Qlsa9toLD49JQ-34VAC5mCCF7K5",
-    "name": "before.txt",
-    "path": "before.txt",
+    "name": "original-contents.txt",
+    "path": "original-contents.txt",
     "is_directory": false,
     "mime_type": "text/plain",
     "size_bytes": 47149,
@@ -3145,8 +3145,8 @@
     "path": "inside.txt",
     "is_directory": false,
     "mime_type": "text/plain",
-    "size_bytes": 13174,
-    "size_formatted": "12.87 KB",
+    "size_bytes": 14359,
+    "size_formatted": "14.02 KB",
     "modified_time": "2026-05-11T16:22:09.795Z"
   },
   {
@@ -3155,8 +3155,8 @@
     "path": "landscape.jpg",
     "is_directory": false,
     "mime_type": "image/jpeg",
-    "size_bytes": 837746,
-    "size_formatted": "818.11 KB",
+    "size_bytes": 2056486,
+    "size_formatted": "1.96 MB",
     "modified_time": "2026-05-11T16:22:23.451Z"
   },
   {
@@ -3165,8 +3165,8 @@
     "path": "poster.jpg",
     "is_directory": false,
     "mime_type": "image/jpeg",
-    "size_bytes": 3260894,
-    "size_formatted": "3.11 MB",
+    "size_bytes": 3922406,
+    "size_formatted": "3.74 MB",
     "modified_time": "2026-05-11T16:22:35.951Z"
   },
   {
