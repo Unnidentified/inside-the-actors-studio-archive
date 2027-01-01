@@ -17,7 +17,7 @@
 **Season 1**
 
 * S01E01 - Paul Newman
-* S01E02 - Alec Baldwin
+* S01E02 - Alec Baldwin (partial)
 * S01E03 - Stephen Sondheim
 * ~~S01E04 - Sidney Lumet~~
 * ~~S01E05 - Shelley Winters~~
@@ -346,7 +346,7 @@
 * ~~S22E03 - Cuba Gooding Jr.~~
 * S22E04 - Cast of Girls
 * S22E05 - Scarlett Johansson
-* S22E06 - Kristen Wiig
+* S22E06 - Kristen Wiig (partial)
 * S22E07 - Ted Danson
 
 **Season 23**

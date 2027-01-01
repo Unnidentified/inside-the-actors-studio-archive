@@ -11,6 +11,13 @@ from collections.abc import Iterable, Sequence
 
 from .model import ArchiveEntry, Episode, group_by_code
 
+#: Optional inline status notes appended in parentheses after the guest name.
+#: ``itas.audit`` strips matching notes before comparing against Wikipedia.
+EPISODE_NOTES: dict[str, str] = {
+    "S01E02": "partial",
+    "S22E06": "partial",
+}
+
 
 def render_checklist(
     episodes: Sequence[Episode],
@@ -43,8 +50,10 @@ def render_checklist(
         lines.append("")
         for episode in sorted(by_season[season], key=lambda ep: ep.code.episode):
             label = f"S{season:02d}E{episode.code.episode:02d} - {episode.guest}"
+            note = EPISODE_NOTES.get(str(episode.code))
             if episode.code in present:
-                lines.append(f"* {label}")
+                suffix = f" ({note})" if note else ""
+                lines.append(f"* {label}{suffix}")
             else:
                 lines.append(f"* ~~{label}~~")
         lines.append("")
