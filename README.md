@@ -50,21 +50,13 @@ Full checklist is available in
 
 ## Recent additions
 
-Full history in [docs/changelog.md](docs/changelog.md).
-
-* 01/01/2027: added S03E05 Christopher Reeve and S03E06 Matt Dillon (recovered lost episodes), shared by u/GrigioGuy; relabeled S03E05 as SD.
-* 12/26/2026: added the full 1h33 broadcast cut of S10E14 Barbra Streisand, shared by nobody-else.
-* 12/18/2026: removed the misfiled 2007 Anthony Hopkins copy from S04E07, renamed the true 1998 copy without the cut suffix.
+* 01/01/2027: added S03E05 Christopher Reeve and S03E06 Matt Dillon -[u/GrigioGuy](https://www.reddit.com/user/GrigioGuy/).
+* 12/26/2026: added full cut of S10E14 Barbra Streisand -[nobody-else](https://github.com/nobody-else).
+* 12/18/2026: removed misfiled 2007 Anthony Hopkins copy from S04E07, renamed 1998 copy.
 * 12/18/2026: removed duplicate S08E09, S12E07, and S20E02 files; relabeled S20E02 as HD.
-* 09/28/2026: Philip Seymour Hoffman (recovered lost episode), Edward Norton broadcast master.
-* 09/12/2026: mirror threads restored across Reddit.
-* 09/06/2026: Anthony Quinn, Queen Latifah.
-* 08/27/2026: Sydney Pollack, Jack Lemmon, Jennifer Jason Leigh, and 10 more.
-* 05/23/2026: Bernadette Peters, Dave Chappelle, Bryan Cranston, alternate cuts.
-* 03/01/2026: Sally Field, Dennis Hopper, Neil Simon, Christopher Walken, Martin Landau, Anjelica Huston.
-* 01/07/2026: Lee Grant, Tommy Lee Jones, Edward Norton, Brad Pitt.
-* 12/23/2025: Julia Roberts (lost media), Kristen Wiig.
-* 12/17/2025: initial release, 195 series episodes and 13 specials.
+* 09/28/2026: added S06E10 Philip Seymour Hoffman and S09E08 Edward Norton -[u/FluffyDoomPatrol](https://www.reddit.com/user/FluffyDoomPatrol/).
+
+Full history in [docs/changelog.md](docs/changelog.md).
 
 ---
 
