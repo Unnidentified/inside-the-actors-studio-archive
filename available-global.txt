@@ -1,30 +1,39 @@
-‎‎
+‎‎ㅤ
 
 # Available Episodes (225 / 277, 81.2% Complete):
 
-[**https://drive.google.com/drive/folders/1\_3WhsWhf\_AUX4JRDNHlkkrN\_6O0XfL1f?usp=drive\_link**](https://drive.google.com/drive/folders/1_3WhsWhf_AUX4JRDNHlkkrN_6O0XfL1f?usp=drive_link)**.**
+**1. Google Drive ->** [drive / folders / Inside the Actors Studio](http://drive.google.com/drive/folders/1_3WhsWhf_AUX4JRDNHlkkrN_6O0XfL1f?usp=drive_link) (much faster than Internet Archive, depending on where you live)
 
-**Internet Archive mirror:** [archive.org/details/inside-the-actors-studio-1994-2018](https://archive.org/details/inside-the-actors-studio-1994-2018)
+**2. Internet Archive:** [archive.org/details/inside-the-actors-studio-1994-2018](https://archive.org/details/inside-the-actors-studio-1994-2018)
 
-**UPDATED MIRRORS:** [github index](https://github.com/Unnidentified/inside-the-actors-studio-archive) (this won't be taken down, save it), r/lostmedia (post now deleted), r/ForgottenTV ([post](https://www.reddit.com/r/ForgottenTV/comments/1wem0ga/inside_the_actors_studio_1994_an_almost_complete/)) and r/DHExchange. ([post](https://www.reddit.com/r/DHExchange/comments/1wem2qq/inside_the_actors_studio_1994_an_almost_complete/)), and to r/acting ([post](https://www.reddit.com/r/acting/comments/1wenhsn/inside_the_actors_studio_1994_an_almost_complete/))
+Deleted posts due to a Reddit Filter Account issue: [r/lostmedia](https://www.reddit.com/r/lostmedia/s/XzP4yb9H9e), [r/ForgottenTV](https://www.reddit.com/r/ForgottenTV/s/FeZeZGaPod), [r/DHExchange](https://www.reddit.com/r/DHExchange/s/ZEs6ZdWYaH), [r/acting](https://www.reddit.com/r/acting/s/SaxhLvBRQr), [r/90sTelevision](https://www.reddit.com/r/90sTelevision/s/QKz68LSYxf), [r/ClassicTV](https://www.reddit.com/r/ClassicTV/s/8kZpsDjCGo)
 
-***NOTE: Episode numbering, dates, seasons, and positioning are prioritized based on this*** [*Wikipedia List of Inside the Actors Studio episodes*](https://en.wikipedia.org/wiki/List_of_Inside_the_Actors_Studio_episodes)*.* ***This repo, the posts and the Google Drive archive are updated regularly (well... from time to time), revised for inconsistencies in naming, and when I find or I'm reached out by people with new episodes, I try to add them as quickly as possible.***
+***NOTE: Episode numbering, dates, seasons, and positioning are prioritized based on this*** [*wikipedia list of Inside the Actors Studio episodes*](https://en.wikipedia.org/wiki/List_of_Inside_the_Actors_Studio_episodes)*.* ***This repo, the posts and the Google Drive archive are updated regularly (well... from time to time), revised for inconsistencies in naming, and when I find some / I'm reached out by people with new episodes, I try to add them as quickly as possible.***
+
+**Backup & Contributions ->** contribute through [unnidentified / inside-the-actors-studio-archive](https://github.com/Unnidentified/inside-the-actors-studio-archive) (bookmark this link, this won't be taken down) or just drop files here in the comments if you have missing episodes.
+
+ㅤ
+
+>**01/01/2027.**  
+• Restore landscape.jpg and poster.jpg images with better colours.
+
+‎ ‎ ‎ ‎ ‎-------------------
 
 >**12/26/2026.**  
-• \[S10E14\] Added the full 1h33 broadcast cut of Barbra Streisand (opening titles, extended introduction, full Q&A), alongside the existing 51 minute copy.  
-**Credits to** nobody-else for providing this ep.
+• \[S10E14\] Added the full 1h33 broadcast cut of Barbra Streisand (opening, introduction, full Q&A).  
+**Credits to** [nobody-else](https://github.com/nobody-else) in Github for providing this ep.
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
 >**12/18/2026.**  
-• Removed the misfiled 2007 Anthony Hopkins copy from S04E07 and renamed the true 1998 copy without the cut suffix. S13E12 keeps the 2007 visit.
-• Removed duplicate `SD2` copies for S08E09, S12E07, and S20E02, renamed the surviving S08E09 and S12E07 files, and relabeled S20E02 as `HD`.
+• Removed the misfiled 2007 Anthony Hopkins copy from S04E07 and renamed the true 1998 copy without the cut suffix.  
+• Removed duplicate `SD2` copies of S08E09, S12E07, and S20E02, and relabeled S20E02 as `HD`.
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
 >**09/28/2026.**  
-• \[S06E10\] Added Philip Seymour Hoffman (episode 10 from season 06). Recovered lost episode from UK/Europe Biography Channel broadcast DVD master (41m 21s, H.264/AAC MP4). Only 1 missing episode remains in S06 (Mary Tyler Moore).  
-• \[S09E08\] Added higher quality DVD broadcast master of Edward Norton (episode 08 from season 09).  
+• \[S06E10\] Added Philip Seymour Hoffman (episode 10 from season 06). Only Mary Tyler Moore is missing from S06.  
+• \[S09E08\] Added higher quality DVD broadcast master of Edward Norton.  
 **Credits to** u/FluffyDoomPatrol for providing these eps.
 
 ‎ ‎ ‎ ‎ ‎-------------------
@@ -467,3 +476,4 @@ Restored posts across reddit. First a YouTube channel got taken down, now my thr
 * S23E07 - James Burrows
 * S23E08 - Lupita Nyong'o
 
+ㅤ
