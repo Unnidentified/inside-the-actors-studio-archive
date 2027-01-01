@@ -36,7 +36,7 @@ Reddit: [r/ForgottenTV](https://www.reddit.com/r/ForgottenTV/comments/1wem0ga/in
 | Missing | 52 |
 | Specials and extras | 13 |
 | Video files | 284 across 238 distinct episodes |
-| Total size | 175.7GB |
+| Total size | 175.7 GB |
 
 Episode numbering, air dates and season placement follow the
 [Wikipedia episode list](https://en.wikipedia.org/wiki/List_of_Inside_the_Actors_Studio_episodes).
