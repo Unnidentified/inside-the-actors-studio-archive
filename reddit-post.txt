@@ -17,34 +17,34 @@
 ㅤ
 
 >**01/01/2027**  
-• \[S03E05\] Added Christopher Reeve (Film&Arts broadcast, SD quality, Spanish subtitles; relabeled from HD to SD).  
-• \[S03E06\] Added Matt Dillon (Bravo Brasil broadcast, 480p, Portuguese subtitles).  
-**Credits to** u/GrigioGuy for sharing these.  
+• \[S03E05\] Add Christopher Reeve's Episode 05 from Season 03.
+• \[S03E06\] Add Matt Dillon's 06 episode from season 03.
 • Restore posts across reddit (again) after having account wrongly flagged by Reddit's filters.  
 • Restore landscape.jpg and poster.jpg images with better colours.
+**Credits to** u/GrigioGuy for sharing the S03E05 & S03E06 eps.  
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
 >**12/27/2026**  
-• Uploaded the complete \~175GB archive, posters and images included to the [Internet Archive](http://archive.org/details/inside-the-actors-studio-1994-2018).
+• Upload the complete \~175GB archive, posters and images included, to the [Internet Archive](http://archive.org/details/inside-the-actors-studio-1994-2018).
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
 >**12/26/2026**  
-• \[S10E14\] Added the full 1h33 broadcast cut of Barbra Streisand (opening, introduction, full Q&A).  
+• \[S10E14\] Add Barbra Streisand full broadcast cut of Episode 14 from season 10.  
 **Credits to** [nobody-else](https://github.com/nobody-else) in Github for providing this ep.
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
 >**12/18/2026**  
-• Removed the misfiled 2007 Anthony Hopkins copy from S04E07 and renamed the true 1998 copy without the cut suffix.  
-• Removed duplicate `SD2` copies of S08E09, S12E07, and S20E02, and relabeled S20E02 as `HD`.
+• Remove misfiled 2007 Anthony Hopkins copy from S04E07 and rename the true 1998 copy.
+• Remove duplicate `SD2` copies of S08E09, S12E07, S20E02, and relabel S20E02 as `HD`.
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
 >**09/28/2026**  
-• \[S06E10\] Added Philip Seymour Hoffman (episode 10 from season 06). Only Mary Tyler Moore is missing from S06.  
-• \[S09E08\] Added higher quality DVD broadcast master of Edward Norton.  
+• \[S06E10\] Add Philip Seymour Hoffman's episode 10 from season 06.  
+• \[S09E08\] Added higher quality broadcast master of Edward Norton.  
 **Credits to** u/FluffyDoomPatrol for providing these eps.
 
 ‎ ‎ ‎ ‎ ‎-------------------
@@ -55,66 +55,66 @@ Restored posts across reddit. First a YouTube channel got taken down, now my thr
 ‎ ‎ ‎ ‎ ‎-------------------
 
 >**09/06/2026**  
-• \[S03E11\] Added Anthony Quinn's episode 11 from season 03.  
-• \[S12E03\] Added Queen Latifah's episode 03 (Russian Dub) from season 12.  
+• \[S03E11\] Add Anthony Quinn's episode 11 from season 03.  
+• \[S12E03\] Add Queen Latifah's episode 03 (Russian Dub) from season 12.  
 **Credits to** u/Z3ppelinDude93 for finding and sharing these.
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
 >**08/27/2026**  
-**•** \[S01E12\] Added Sydney Pollack's episode 12 from season 01.  
-**•** \[S04E10\] Added Jack Lemmon's episode 10 from season 04.  
-**•** \[S05E11\] Added Jennifer Jason Leigh's episode 11 from season 05.  
-**•** \[S06E13\] Added Sigourney Weaver's episode 13 from season 06.  
-**•** \[S07E18\] Added Burt Reynolds's episode 18 from season 07.  
-**•** \[S08E07\] Added a second cut of Stockard Channing's episode 07 from season 08.  
-**•** \[S08E17\] Added Vanessa Redgrave's episode 17 from season 08.  
-**•** \[S12E01\] Added Cast of The Producers' episode 01 from season 12.  
-**•** \[S14E01\] Added Sarah Jessica Parker's episode 01 from season 14.  
-**•** \[S15E08\] Added Anthony LaPaglia's episode 08 from season 15.  
-**•** \[S21E01\] Added Sarah Silverman's episode 01 from season 21.  
-**•** \[S21E04\] Added Jeff Daniels's episode 04 from season 21.  
-**•** \[S22E01\] Added Jessica Chastain's episode 01 from season 22.  
+**•** \[S01E12\] Add Sydney Pollack's episode 12 from season 01.  
+**•** \[S04E10\] Add Jack Lemmon's episode 10 from season 04.  
+**•** \[S05E11\] Add Jennifer Jason Leigh's episode 11 from season 05.  
+**•** \[S06E13\] Add Sigourney Weaver's episode 13 from season 06.  
+**•** \[S07E18\] Add Burt Reynolds's episode 18 from season 07.  
+**•** \[S08E07\] Add a second cut of Stockard Channing's episode 07 from season 08.  
+**•** \[S08E17\] Add Vanessa Redgrave's episode 17 from season 08.  
+**•** \[S12E01\] Add Cast of The Producers' episode 01 from season 12.  
+**•** \[S14E01\] Add Sarah Jessica Parker's episode 01 from season 14.  
+**•** \[S15E08\] Add Anthony LaPaglia's episode 08 from season 15.  
+**•** \[S21E01\] Add Sarah Silverman's episode 01 from season 21.  
+**•** \[S21E04\] Add Jeff Daniels's episode 04 from season 21.  
+**•** \[S22E01\] Add Jessica Chastain's episode 01 from season 22.  
 **Credits to** u/rutgerrules and u/GrigioGuy for reaching out to me with these.
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
 >**05/23/2026**  
-**•** \[S07E01\] Added Bernadette Peters's episode 01 from season 07.  
-**•** \[S07E15\] Added higher quality cuts of Robin Williams's episode 15 from season 07.  
-**•** \[S11E22\] Added extra cuts of Elton John's episode 22 from season 11.  
-**•** \[S15E02\] Added Dave Chappelle's episode 02 (James Lipton celebration) from season 15.  
-**•** \[S15E04\] Added Josh Brolin's episode 04 from season 15.  
-**•** \[S21E02\] Added Bryan Cranston's episode 02 from season 21.  
-**•** \[S22E07\] Added Ted Danson's episode 07 from season 22.
+**•** \[S07E01\] Add Bernadette Peters's episode 01 from season 07.  
+**•** \[S07E15\] Add higher quality cuts of Robin Williams's episode 15 from season 07.  
+**•** \[S11E22\] Add extra cuts of Elton John's episode 22 from season 11.  
+**•** \[S15E02\] Add Dave Chappelle's episode 02 (James Lipton celebration) from season 15.  
+**•** \[S15E04\] Add Josh Brolin's episode 04 from season 15.  
+**•** \[S21E02\] Add Bryan Cranston's episode 02 from season 21.  
+**•** \[S22E07\] Add Ted Danson's episode 07 from season 22.
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
 >**03/01/2026**  
-**•** \[S01E06\] Added Sally Field's episode 06 from season 01.  
-**•** \[S01E07\] Added a higher quality cut of Dennis Hopper's episode 07 from season 01.  
-**•** \[S01E11\] Added Neil Simon's episode 11 from season 01.  
-**•** \[S02E09\] Added a higher quality cut of Christopher Walken's episode 09 from season 02.  
-**•** \[S02E12\] Added Martin Landau's episode 12 from season 02.  
-**•** \[S03E04\] Added Anjelica Huston's episode 04 from season 03.  
-**•** \[S07E07\] Added a higher quality cut of Ed Harris's episode 07 from season 07.  
-**•** \[S18E02\] Added a longer and a higher quality cut of Brad Pitt's episode 02 from season 18.  
+**•** \[S01E06\] Add Sally Field's episode 06 from season 01.  
+**•** \[S01E07\] Add a higher quality cut of Dennis Hopper's episode 07 from season 01.  
+**•** \[S01E11\] Add Neil Simon's episode 11 from season 01.  
+**•** \[S02E09\] Add a higher quality cut of Christopher Walken's episode 09 from season 02.  
+**•** \[S02E12\] Add Martin Landau's episode 12 from season 02.  
+**•** \[S03E04\] Add Anjelica Huston's episode 04 from season 03.  
+**•** \[S07E07\] Add a higher quality cut of Ed Harris's episode 07 from season 07.  
+**•** \[S18E02\] Add a longer and a higher quality cut of Brad Pitt's episode 02 from season 18.  
 **Credits to** [https://actors-studio.org/web/inside-the-actors-studio/](https://actors-studio.org/web/inside-the-actors-studio/) for these episodes.
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
 >**01/07/2026**  
-**•** \[S02E01\] Added Lee Grant's episode 01 from season 02.  
-**•** \[S03E07\] Added Tommy Lee Jones's episode 07 from season 03.  
-**•** \[S09E08\] Added Edward Norton's episode 08 from season 09.  
-**•** \[S18E02\] Added Brad Pitt's episode 02 from season 18.  
+**•** \[S02E01\] Add Lee Grant's episode 01 from season 02.  
+**•** \[S03E07\] Add Tommy Lee Jones's episode 07 from season 03.  
+**•** \[S09E08\] Add Edward Norton's episode 08 from season 09.  
+**•** \[S18E02\] Add Brad Pitt's episode 02 from season 18.  
 **Credits to** u/austintolin for these episodes.
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
 >**12/23/2025**  
-**•** \[S03E09\] Added Julia Roberts’s episode 09 from season 03.  
-**•** \[S22E06\] Added Kristen Wiig’s episode 06 from season 22.
+**•** \[S03E09\] Add Julia Roberts’s episode 09 from season 03.  
+**•** \[S22E06\] Add Kristen Wiig’s episode 06 from season 22.
 
 ‎ ‎ ‎ ‎ ‎-------------------
 
