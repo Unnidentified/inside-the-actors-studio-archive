@@ -1,6 +1,6 @@
 # Maintainer and agent handoff
 
-Operational guide and repository conventions. Read this together with
+You are reading the briefing for whoever works on byper next. It is written for a person or a model with no prior context. Read it top to bottom before you touch a file. It contains the operational guide and repository conventions. Read this together with
 [tools.md](tools.md) and [known-issues.md](known-issues.md) before opening a
 pull request or touching the audit tooling.
 
