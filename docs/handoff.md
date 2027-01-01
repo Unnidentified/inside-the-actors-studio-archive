@@ -101,8 +101,8 @@ Never hand-edit `data/episodes.json`, `data/drive_snapshot.json`,
 `reddit-post.txt`. When archive files change, update these manually
 alongside the regenerated snapshot and checklist:
 
-- `README.md` (`Status` table and `Recent additions`)
-- `reddit-post.txt` (line 3 summary counts and the dated Reddit log block)
+- `README.md` (`Status` table; total size in decimal GB, no `Recent additions` section)
+- `reddit-post.txt` (line 3 summary counts and the dated Reddit log block, using short imperative bullets like `Add`, `Remove`, `Upload`, `Restore`)
 - `docs/changelog.md`
 
 See [tools.md](tools.md) for the `ffmpeg` normalization command and container

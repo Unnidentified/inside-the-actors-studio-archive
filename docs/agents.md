@@ -30,6 +30,19 @@ dash character only.
 
 State the thing. Give the reason. Stop.
 
+## Repo and log style
+
+Keep `README.md` minimal: no `Recent additions` section (history stays in
+`docs/changelog.md`, linked with `Full rewrite history in [docs/changelog.md](docs/changelog.md).`),
+Table of Contents limited to `Status` and `Contributing`, and total size in
+decimal GB (`1000^3`).
+
+In `reddit-post.txt` dated log entries, use short imperative bullets
+(`Add`, `Remove`, `Upload`, `Restore`) rather than past tense:
+`[SxxEyy] Add <Guest>'s episode YY from season XX.`, without technical codec
+or subtitle details in the Reddit log line. Keep `**Credits to**` at the end
+of the dated block. Technical details belong in `docs/changelog.md`.
+
 ## Attribution
 
 Do not list the agent tooling as a contributor or participant anywhere: not
