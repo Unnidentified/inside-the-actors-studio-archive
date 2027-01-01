@@ -371,13 +371,23 @@
   },
   {
     "id": "1d_-PpvWHTDYQiSRtVkTGx5tEAWpuQ8hf",
-    "name": "S03E05.ChristopherReeve-1996.04.07.ITAS.HD.mp4",
-    "path": "Season 03/S03E05.ChristopherReeve-1996.04.07.ITAS.HD.mp4",
+    "name": "S03E05.ChristopherReeve-1996.04.07.ITAS.SD.mp4",
+    "path": "Season 03/S03E05.ChristopherReeve-1996.04.07.ITAS.SD.mp4",
     "is_directory": false,
     "mime_type": "video/mp4",
     "size_bytes": 985202324,
     "size_formatted": "939.56 MB",
     "modified_time": "2027-01-01T21:11:16.000Z"
+  },
+  {
+    "id": "1Xnp8O0VBftrvpz34p_bJRUfgl0NUpRVl",
+    "name": "S03E06.MattDillon-1996.04.14.ITAS.SD.mp4",
+    "path": "Season 03/S03E06.MattDillon-1996.04.14.ITAS.SD.mp4",
+    "is_directory": false,
+    "mime_type": "video/mp4",
+    "size_bytes": 632303714,
+    "size_formatted": "603.01 MB",
+    "modified_time": "2027-01-01T21:42:18.000Z"
   },
   {
     "id": "1cWR5-zqcNx9pwrRo4oDgkHa6jGyO0GcY",
