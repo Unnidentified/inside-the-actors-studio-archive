@@ -12,9 +12,11 @@ Internet Archive as well (not sure how long it'll last, but hey, better 2 than 1
 Archives: [Google Drive public folder](https://drive.google.com/drive/folders/1_3WhsWhf_AUX4JRDNHlkkrN_6O0XfL1f?usp=drive_link),
 [Internet Archive mirror](https://archive.org/details/inside-the-actors-studio-1994-2018)
 
-Reddit: [r/ForgottenTV](https://www.reddit.com/r/ForgottenTV/comments/1wem0ga/inside_the_actors_studio_1994_an_almost_complete/),
-[r/DHExchange](https://www.reddit.com/r/DHExchange/comments/1wem2qq/inside_the_actors_studio_1994_an_almost_complete/),
-[r/acting](https://www.reddit.com/r/acting/comments/1wenhsn/inside_the_actors_studio_1994_an_almost_complete/)
+Reddit: [r/ForgottenTV](https://www.reddit.com/r/ForgottenTV/s/bWmMXcJVPm),
+[r/DHExchange](https://www.reddit.com/r/DHExchange/s/qsRSdNv8Vo),
+[r/acting](https://www.reddit.com/r/acting/s/ruNejizXpD),
+[r/90sTelevision](https://www.reddit.com/r/90sTelevision/s/QFcgFupRYQ),
+[r/ClassicTV](https://www.reddit.com/r/ClassicTV/s/mHH2z49uXT)
 
 <img width="2678" height="1504" alt="itas" src="https://github.com/user-attachments/assets/c4b7c532-dcb4-4a96-8e4b-71c1dc05072a" />
 
