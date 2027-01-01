@@ -24,7 +24,6 @@ Reddit: [r/ForgottenTV](https://www.reddit.com/r/ForgottenTV/s/bWmMXcJVPm),
 ### Table of Contents
 
 - [Status](#status)
-- [Recent additions](#recent-additions)
 - [Contributing](#contributing)
 
 ---
@@ -46,25 +45,12 @@ Episode numbering, air dates and season placement follow the
 Full checklist is available in
 [docs/episodes.md](docs/episodes.md).
 
----
-
-## Recent additions
-
-* 01/01/2027: added S03E05 Christopher Reeve and S03E06 Matt Dillon -[u/GrigioGuy](https://www.reddit.com/user/GrigioGuy/).
-* 12/26/2026: added full cut of S10E14 Barbra Streisand -[nobody-else](https://github.com/nobody-else).
-* 12/18/2026: removed misfiled 2007 Anthony Hopkins copy from S04E07, renamed 1998 copy.
-* 12/18/2026: removed duplicate S08E09, S12E07, and S20E02 files; relabeled S20E02 as HD.
-* 09/28/2026: added S06E10 Philip Seymour Hoffman and S09E08 Edward Norton -[u/FluffyDoomPatrol](https://www.reddit.com/user/FluffyDoomPatrol/).
-
-Full history in [docs/changelog.md](docs/changelog.md).
+Full rewrite history in [docs/changelog.md](docs/changelog.md).
 
 ---
 
 ## Contributing
-
-Missing an episode, or have a better copy? See [CONTRIBUTING.md](CONTRIBUTING.md).
-Documented issues are in
-[docs/known-issues.md](docs/known-issues.md).
+• Missing an episode, or have a better copy? See [CONTRIBUTING.md](CONTRIBUTING.md) (see [docs/known-issues.md](docs/known-issues.md)).
 
 ---
 
