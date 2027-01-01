@@ -58,9 +58,9 @@ class TestAuditOnRealData:
     def test_coverage_matches_the_readme(self, episodes, archive):
         report = run_audit(episodes, archive)
         assert report.coverage.total == 277
-        assert report.coverage.present == 225
+        assert report.coverage.present == 226
         assert report.coverage.specials == 13
-        assert report.coverage.distinct_episodes == 238
+        assert report.coverage.distinct_episodes == 239
 
     def test_tracking_document_is_consistent(self, episodes, archive, tracking_text):
         report = run_audit(episodes, archive, tracking_text)
