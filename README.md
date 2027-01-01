@@ -34,11 +34,11 @@ Reddit: [r/ForgottenTV](https://www.reddit.com/r/ForgottenTV/s/bWmMXcJVPm),
 | ////////////////////////////////////////// | //////////////////////////////////////////////// |
 | --- | --- |
 | Canonical series episodes | 277 (seasons 1-23) |
-| Preserved | 226 (81.6%) |
-| Missing | 51 |
+| Preserved | 227 (81.9%) |
+| Missing | 50 |
 | Specials and extras | 13 |
-| Video files | 285 across 239 distinct episodes |
-| Total size | 176.7 GB |
+| Video files | 286 across 240 distinct episodes |
+| Total size | 177.3 GB |
 
 Episode numbering, air dates and season placement follow the
 [Wikipedia episode list](https://en.wikipedia.org/wiki/List_of_Inside_the_Actors_Studio_episodes).
@@ -52,7 +52,7 @@ Full checklist is available in
 
 Full history in [docs/changelog.md](docs/changelog.md).
 
-* 01/01/2027: added S03E05 Christopher Reeve (recovered lost episode, Film&Arts broadcast), shared by u/GrigioGuy.
+* 01/01/2027: added S03E05 Christopher Reeve and S03E06 Matt Dillon (recovered lost episodes), shared by u/GrigioGuy; relabeled S03E05 as SD.
 * 12/26/2026: added the full 1h33 broadcast cut of S10E14 Barbra Streisand, shared by nobody-else.
 * 12/18/2026: removed the misfiled 2007 Anthony Hopkins copy from S04E07, renamed the true 1998 copy without the cut suffix.
 * 12/18/2026: removed duplicate S08E09, S12E07, and S20E02 files; relabeled S20E02 as HD.

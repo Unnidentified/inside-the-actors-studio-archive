@@ -10,9 +10,14 @@ the day the Drive folder changed.
 ### Added
 
 * S03E05 (Christopher Reeve), shared by u/GrigioGuy. Film&Arts broadcast
-  capture (`1920x1080` pillarboxed 4:3, progressive H.264/AAC, 59m30s,
+  capture (`1920x1080` pillarboxed 4:3 upscale, progressive H.264/AAC, 59m30s,
   hardcoded Spanish subtitles), added as
-  `S03E05.ChristopherReeve-1996.04.07.ITAS.HD.mp4`.
+  `S03E05.ChristopherReeve-1996.04.07.ITAS.SD.mp4` (initially uploaded as `HD`
+  and relabeled to `SD` to reflect the source quality).
+* S03E06 (Matt Dillon), shared by u/GrigioGuy. Bravo Brasil broadcast
+  capture (`640x480` 4:3, progressive H.264/AAC, 1h15m07s, hardcoded
+  Portuguese subtitles), added as
+  `S03E06.MattDillon-1996.04.14.ITAS.SD.mp4`.
 
 ## [2026-12-26]
 
