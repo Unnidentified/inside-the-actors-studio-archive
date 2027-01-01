@@ -65,7 +65,7 @@ Prints the availability checklist, or writes it back into a document.
 
 ```bash
 itas render
-itas render --write                              # write docs/episodes.md and rewrite available-global.txt
+itas render --write                              # write docs/episodes.md and rewrite reddit-post.txt
 itas render --write --also OTHER.md              # also update a secondary file
 ```
 

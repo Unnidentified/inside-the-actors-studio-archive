@@ -4,7 +4,7 @@ The audit answers three questions:
 
 1. Which canonical episodes are present in the archive?
 2. Do the filenames agree with Wikipedia on guest and air date?
-3. Do the tracking documents (``available-global.txt``) agree with reality?
+3. Do the tracking documents (``reddit-post.txt``) agree with reality?
 
 Every check returns structured :class:`Finding` objects so both the CLI and
 the tests can inspect them without parsing printed output.
@@ -254,7 +254,7 @@ _TRACKING_LINE_RE = re.compile(
 
 @dataclass(frozen=True)
 class TrackingEntry:
-    """One line of the ``available-global.txt`` checklist."""
+    """One line of the ``reddit-post.txt`` checklist."""
 
     code: EpisodeCode
     guest: str
